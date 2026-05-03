@@ -1,0 +1,19 @@
+Scenario overview:
+Version: 2.1
+Author: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/) BSI-Flex1889:v2.0'
+State: 'Final'
+
+There is no junction present. 
+
+There is 1 road, Road R1.
+Road R1 is a 100 to 120 'm' straight B road, a level plane.
+
+There is 1 lane on Road R1, Lane L1. Lane L1 has broken line. 
+There are streetlights on Road R1, there is vegetation on Road R1, there are buildings on Road R1.
+There is 1 vehicle and 1 cyclist, vehicle ego and cyclist Cyc1. 
+Vehicle ego is at Road R1 and Lane L1.
+Cyclist Cyc1 is at Road R1 and Lane L1, and cyclist Cyc1 is at front of vehicle ego with a distance of 14.0 to 16.0 'm'. 
+
+When vehicle ego is driving, cyclist Cyc1 drives away from vehicle ego at its front with a distance, at a very slow speed of 9.1 to 9.5 'mph'. 
+
+The scenario takes place between 08:00 to 20:00, under a lighting condition of 100.0 to 25000.0 'lx' , and a cloud condition of 0 to 1 'oktas'.  

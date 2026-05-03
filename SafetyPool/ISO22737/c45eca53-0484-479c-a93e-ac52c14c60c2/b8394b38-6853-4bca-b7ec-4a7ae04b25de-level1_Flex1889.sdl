@@ -1,0 +1,15 @@
+Scenario overview:
+Version: 2.1
+Author: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/) BSI-Flex1889:v2.0'
+State: 'Final'
+
+There is no junction present. 
+
+There is 1 road, Road R1.
+Road R1 is a 150 to 250 'm' straight B road, a level plane.
+
+There is 1 lane on Road R1, Lane L1. Lane L1 has broken line. 
+There are streetlights on Road R1, there is vegetation on Road R1, there are buildings on Road R1.
+
+
+The scenario takes place between 08:00 to 20:00, under a lighting condition of 100.0 to 25000.0 'lx' , and a cloud condition of 0 to 1 'oktas'.  

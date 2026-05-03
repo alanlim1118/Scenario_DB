@@ -1,0 +1,3770 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="1" date="2025-09-25T11:48:04.2Z" author="Verification and Validation Team, WMG" description="This file has been auto-generated :v1.5" />
+  <ParameterDeclarations>
+    <ParameterDeclaration name="Ego_init_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Ego_init_heading" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Ego_init_tOffset" parameterType="double" value="-0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="-0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Ego_init_sPosition" parameterType="double" value="116.44">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="116.44" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_init_heading" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_init_tOffset" parameterType="double" value="-0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="-0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_init_sPosition" parameterType="double" value="74.03159199999999">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="74.03159199999999" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_init_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_init_heading" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_init_tOffset" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_init_sPosition" parameterType="double" value="92.519512">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="92.519512" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_init_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_13_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_3_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_7_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_9_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_4_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_12_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_6_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_9_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_8_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_2_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_10_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_16_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_6_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_5_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_12_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_9_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_6_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_2_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_2_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_2_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_1_acceleration" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_5_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_6_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_3_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_15_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_9_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_4_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_4_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_11_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_8_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_8_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_3_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_1_acceleration" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_11_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_7_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="environment_init_sun_intensity" parameterType="double" value="17500.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="greaterOrEqual" value="10000.0" />
+        <ValueConstraint rule="lessThan" value="25000.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_14_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_1_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_5_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_8_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_11_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_5_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_10_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_11_acceleration" parameterType="double" value="-100.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="-100.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_4_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_3_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_13_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_10_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_14_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_7_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_15_acceleration" parameterType="double" value="10.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="10.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_7_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_1_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_10_speed" parameterType="double" value="13.410818059901652">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="13.410818059901652" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car2_2_16_acceleration" parameterType="double" value="-100.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="-100.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+  </ParameterDeclarations>
+  <CatalogLocations />
+  <RoadNetwork>
+    <LogicFile filepath="6570db3debf7cd1682994455ccda7eab.xodr" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="Ego">
+      <Vehicle name="Ego" vehicleCategory="car">
+        <ParameterDeclarations />
+        <BoundingBox>
+          <Center x="1.4" y="0.0" z="0.8" />
+          <Dimensions width="2.0" length="4.2" height="1.6" />
+        </BoundingBox>
+        <Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200" />
+        <Axles>
+          <FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5" />
+          <RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5" />
+        </Axles>
+        <Properties />
+      </Vehicle>
+      <ObjectController />
+    </ScenarioObject>
+    <ScenarioObject name="Car1">
+      <Vehicle name="Car1" vehicleCategory="car">
+        <ParameterDeclarations />
+        <BoundingBox>
+          <Center x="1.4" y="0.0" z="0.8" />
+          <Dimensions width="2.0" length="4.2" height="1.6" />
+        </BoundingBox>
+        <Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200" />
+        <Axles>
+          <FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5" />
+          <RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5" />
+        </Axles>
+        <Properties />
+      </Vehicle>
+      <ObjectController />
+    </ScenarioObject>
+    <ScenarioObject name="Car2">
+      <Vehicle name="Car2" vehicleCategory="car">
+        <ParameterDeclarations />
+        <BoundingBox>
+          <Center x="1.4" y="0.0" z="0.8" />
+          <Dimensions width="2.0" length="4.2" height="1.6" />
+        </BoundingBox>
+        <Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200" />
+        <Axles>
+          <FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5" />
+          <RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5" />
+        </Axles>
+        <Properties />
+      </Vehicle>
+      <ObjectController />
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <GlobalAction>
+          <EnvironmentAction>
+            <Environment name="Env1">
+              <TimeOfDay animation="true" dateTime="2025-09-25T12:00:04.393Z" />
+              <Weather cloudState="cloudy">
+                <Sun intensity="$environment_init_sun_intensity" azimuth="0.0" elevation="0" />
+                <Precipitation precipitationType="dry" precipitationIntensity="0.0" />
+                <Wind direction="0.0" speed="0.0" />
+              </Weather>
+            </Environment>
+          </EnvironmentAction>
+        </GlobalAction>
+        <Private entityRef="Ego">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <LanePosition roadId="4" laneId="-1" s="$Ego_init_sPosition" offset="$Ego_init_tOffset">
+                  <Orientation h="$Ego_init_heading" type="relative" />
+                </LanePosition>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$Ego_init_speed" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="Car1">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <LanePosition roadId="3" laneId="-1" s="$Car1_init_sPosition" offset="$Car1_init_tOffset">
+                  <Orientation h="$Car1_init_heading" type="relative" />
+                </LanePosition>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$Car1_init_speed" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="Car2">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <LanePosition roadId="1" laneId="1" s="$Car2_init_sPosition" offset="$Car2_init_tOffset">
+                  <Orientation h="$Car2_init_heading" type="relative" />
+                </LanePosition>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$Car2_init_speed" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Story name="SSMS1">
+      <Act name="SSMS1.ACT.Phase1.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P1">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P1.Stop">
+              <Action name="SSMS1.ACTION.Phase1.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_1_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_1_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition1" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition2" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition3" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase2.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase2.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P2">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P2.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase2.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_2_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_2_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition4" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase1.Agent.Car1.stopTransition6" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase1.Agent.Car1.endTransition7" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase1.Agent.Car1.completeState8" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase1.Agent.Car1.Drive.stopTransition9" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase1.Agent.Car1.Drive.endTransition10" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase1.Agent.Car1.Drive.completeState11" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition12" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase3.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase3.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P3">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P3.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase3.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_3_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_3_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition13" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition15" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase2.Agent.Car1.stopTransition16" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition14" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase2.Agent.Car1.endTransition17" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition14" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase2.Agent.Car1.completeState18" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition14" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase2.Agent.Car1.Drive.stopTransition19" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition14" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase2.Agent.Car1.Drive.endTransition20" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition14" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase2.Agent.Car1.Drive.completeState21" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition14" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition22" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase4.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase4.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P4">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P4.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase4.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_4_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_4_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition23" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition25" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.968201" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase3.Agent.Car1.stopTransition26" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase3.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition24" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase3.Agent.Car1.endTransition27" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase3.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition24" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase3.Agent.Car1.completeState28" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase3.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition24" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase3.Agent.Car1.Drive.stopTransition29" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase3.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition24" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase3.Agent.Car1.Drive.endTransition30" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase3.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition24" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase3.Agent.Car1.Drive.completeState31" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase3.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition24" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition32" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.684868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase5.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase5.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P5">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P5.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase5.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_5_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_5_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition33" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition35" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.684868" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase4.Agent.Car1.stopTransition36" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase4.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition34" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.684868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase4.Agent.Car1.endTransition37" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase4.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition34" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.684868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase4.Agent.Car1.completeState38" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase4.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition34" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.684868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase4.Agent.Car1.Drive.stopTransition39" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase4.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition34" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.684868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase4.Agent.Car1.Drive.endTransition40" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase4.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition34" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.684868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase4.Agent.Car1.Drive.completeState41" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase4.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition34" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.684868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition42" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase6.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase6.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P6">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P6.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase6.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_6_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_6_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition43" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition45" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase5.Agent.Car1.stopTransition46" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase5.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition44" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase5.Agent.Car1.endTransition47" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase5.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition44" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase5.Agent.Car1.completeState48" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase5.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition44" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase5.Agent.Car1.Drive.stopTransition49" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase5.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition44" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase5.Agent.Car1.Drive.endTransition50" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase5.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition44" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase5.Agent.Car1.Drive.completeState51" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase5.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition44" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition52" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase7.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase7.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P7">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P7.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase7.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_7_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_7_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition53" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition55" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase6.Agent.Car1.stopTransition56" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase6.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition54" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase6.Agent.Car1.endTransition57" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase6.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition54" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase6.Agent.Car1.completeState58" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase6.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition54" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase6.Agent.Car1.Drive.stopTransition59" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase6.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition54" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase6.Agent.Car1.Drive.endTransition60" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase6.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition54" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase6.Agent.Car1.Drive.completeState61" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase6.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition54" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition62" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.834868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase8.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase8.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P8">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P8.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase8.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_8_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_8_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition63" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition65" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.834868" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase7.Agent.Car1.stopTransition66" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase7.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition64" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.834868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase7.Agent.Car1.endTransition67" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase7.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition64" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.834868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase7.Agent.Car1.completeState68" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase7.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition64" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.834868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase7.Agent.Car1.Drive.stopTransition69" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase7.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition64" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.834868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase7.Agent.Car1.Drive.endTransition70" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase7.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition64" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.834868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase7.Agent.Car1.Drive.completeState71" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase7.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition64" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.834868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition72" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="5.551535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase9.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase9.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P9">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P9.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase9.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_9_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_9_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition73" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition75" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="5.551535" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase8.Agent.Car1.stopTransition76" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase8.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition74" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="5.551535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase8.Agent.Car1.endTransition77" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase8.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition74" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="5.551535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase8.Agent.Car1.completeState78" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase8.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition74" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="5.551535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase8.Agent.Car1.Drive.stopTransition79" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase8.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition74" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="5.551535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase8.Agent.Car1.Drive.endTransition80" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase8.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition74" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="5.551535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase8.Agent.Car1.Drive.completeState81" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase8.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition74" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="5.551535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition82" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.434868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase10.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase10.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P10">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P10.Drive_Towards">
+              <Action name="SSMS1.ACTION.Phase10.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_10_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_10_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition83" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition85" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.434868" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase9.Agent.Car1.stopTransition86" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase9.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition84" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.434868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase9.Agent.Car1.endTransition87" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase9.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition84" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.434868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase9.Agent.Car1.completeState88" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase9.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition84" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.434868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase9.Agent.Car1.Drive.stopTransition89" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase9.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition84" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.434868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase9.Agent.Car1.Drive.endTransition90" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase9.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition84" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.434868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase9.Agent.Car1.Drive.completeState91" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase9.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition84" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.434868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition92" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.151535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase11.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase11.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P11">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P11.Stop">
+              <Action name="SSMS1.ACTION.Phase11.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_11_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_11_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition93" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition95" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.151535" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase10.Agent.Car1.stopTransition96" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase10.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition94" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.151535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase10.Agent.Car1.endTransition97" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase10.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition94" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.151535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase10.Agent.Car1.completeState98" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase10.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition94" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.151535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase10.Agent.Car1.Drive.stopTransition99" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase10.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition94" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.151535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase10.Agent.Car1.Drive.endTransition100" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase10.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition94" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.151535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase10.Agent.Car1.Drive.completeState101" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase10.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition94" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.151535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger></StopTrigger>
+      </Act>
+    </Story>
+    <Story name="SSMS2">
+      <Act name="SSMS2.ACT.Phase1.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P1">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P1.Stop">
+              <Action name="SSMS2.ACTION.Phase1.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_1_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_1_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition102" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition103" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition104" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase2.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase2.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P2">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P2.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase2.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_2_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_2_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition105" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase1.Agent.Car2.stopTransition107" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase1.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition106" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase1.Agent.Car2.endTransition108" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase1.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition106" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase1.Agent.Car2.completeState109" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase1.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition106" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase1.Agent.Car2.Drive.stopTransition110" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase1.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition106" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase1.Agent.Car2.Drive.endTransition111" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase1.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition106" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase1.Agent.Car2.Drive.completeState112" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase1.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition106" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition113" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase3.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase3.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P3">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P3.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase3.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_3_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_3_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition114" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition116" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase2.Agent.Car2.stopTransition117" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase2.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition115" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase2.Agent.Car2.endTransition118" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase2.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition115" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase2.Agent.Car2.completeState119" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase2.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition115" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase2.Agent.Car2.Drive.stopTransition120" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase2.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition115" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase2.Agent.Car2.Drive.endTransition121" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase2.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition115" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase2.Agent.Car2.Drive.completeState122" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase2.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition115" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.184868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition123" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.901534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase4.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase4.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P4">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P4.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase4.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_4_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_4_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition124" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition126" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.901534" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase3.Agent.Car2.stopTransition127" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase3.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition125" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.901534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase3.Agent.Car2.endTransition128" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase3.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition125" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.901534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase3.Agent.Car2.completeState129" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase3.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition125" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.901534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase3.Agent.Car2.Drive.stopTransition130" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase3.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition125" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.901534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase3.Agent.Car2.Drive.endTransition131" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase3.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition125" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.901534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase3.Agent.Car2.Drive.completeState132" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase3.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition125" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="1.901534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition133" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.618201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase5.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase5.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P5">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P5.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase5.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_5_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_5_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition134" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition136" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.618201" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase4.Agent.Car2.stopTransition137" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase4.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition135" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.618201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase4.Agent.Car2.endTransition138" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase4.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition135" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.618201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase4.Agent.Car2.completeState139" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase4.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition135" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.618201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase4.Agent.Car2.Drive.stopTransition140" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase4.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition135" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.618201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase4.Agent.Car2.Drive.endTransition141" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase4.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition135" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.618201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase4.Agent.Car2.Drive.completeState142" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase4.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition135" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="2.618201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition143" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase6.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase6.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P6">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P6.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase6.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_6_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_6_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition144" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition146" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase5.Agent.Car2.stopTransition147" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase5.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition145" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase5.Agent.Car2.endTransition148" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase5.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition145" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase5.Agent.Car2.completeState149" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase5.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition145" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase5.Agent.Car2.Drive.stopTransition150" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase5.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition145" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase5.Agent.Car2.Drive.endTransition151" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase5.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition145" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase5.Agent.Car2.Drive.completeState152" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase5.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition145" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="3.401534" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition153" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase7.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase7.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P7">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P7.TurnLeft_Away">
+              <Action name="SSMS2.ACTION.Phase7.Agent.Car2.TurnLeft_Away">
+                <PrivateAction>
+                  <RoutingAction>
+                    <AcquirePositionAction>
+                      <Position>
+                        <LanePosition roadId="4" laneId="1" offset="0.0" s="2.0" />
+                      </Position>
+                    </AcquirePositionAction>
+                  </RoutingAction>
+                </PrivateAction>
+              </Action>
+              <Action name="SSMS2.ACTION.Phase7.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_7_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_7_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition154" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition156" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase6.Agent.Car2.stopTransition157" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase6.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition155" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase6.Agent.Car2.endTransition158" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase6.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition155" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase6.Agent.Car2.completeState159" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase6.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition155" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase6.Agent.Car2.Drive.stopTransition160" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase6.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition155" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase6.Agent.Car2.Drive.endTransition161" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase6.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition155" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase6.Agent.Car2.Drive.completeState162" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase6.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition155" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="4.118201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition163" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.868201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase8.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase8.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P8">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P8.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase8.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_8_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_8_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition164" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition167" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.868201" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="ReachPositionCondition166" delay="0.0" conditionEdge="none">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="Car2" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <ReachPositionCondition tolerance="0.5">
+                    <Position>
+                      <LanePosition roadId="4" laneId="1" offset="0.0" s="2.0" />
+                    </Position>
+                  </ReachPositionCondition>
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase7.Agent.Car2.stopTransition168" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase7.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition165" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.868201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="ReachPositionCondition166" delay="0.0" conditionEdge="none">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="Car2" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <ReachPositionCondition tolerance="0.5">
+                    <Position>
+                      <LanePosition roadId="4" laneId="1" offset="0.0" s="2.0" />
+                    </Position>
+                  </ReachPositionCondition>
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase7.Agent.Car2.endTransition169" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase7.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition165" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.868201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="ReachPositionCondition166" delay="0.0" conditionEdge="none">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="Car2" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <ReachPositionCondition tolerance="0.5">
+                    <Position>
+                      <LanePosition roadId="4" laneId="1" offset="0.0" s="2.0" />
+                    </Position>
+                  </ReachPositionCondition>
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase7.Agent.Car2.completeState170" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase7.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition165" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.868201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="ReachPositionCondition166" delay="0.0" conditionEdge="none">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="Car2" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <ReachPositionCondition tolerance="0.5">
+                    <Position>
+                      <LanePosition roadId="4" laneId="1" offset="0.0" s="2.0" />
+                    </Position>
+                  </ReachPositionCondition>
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase7.Agent.Car2.Drive.stopTransition171" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase7.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="action.SSMS2.ACTION.Phase7.Agent.Car2.TurnLeft_Away.stopTransition172" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase7.Agent.Car2.TurnLeft_Away" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition165" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.868201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="ReachPositionCondition166" delay="0.0" conditionEdge="none">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="Car2" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <ReachPositionCondition tolerance="0.5">
+                    <Position>
+                      <LanePosition roadId="4" laneId="1" offset="0.0" s="2.0" />
+                    </Position>
+                  </ReachPositionCondition>
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase7.Agent.Car2.Drive.endTransition173" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase7.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="action.SSMS2.ACTION.Phase7.Agent.Car2.TurnLeft_Away.endTransition174" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase7.Agent.Car2.TurnLeft_Away" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition165" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.868201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="ReachPositionCondition166" delay="0.0" conditionEdge="none">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="Car2" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <ReachPositionCondition tolerance="0.5">
+                    <Position>
+                      <LanePosition roadId="4" laneId="1" offset="0.0" s="2.0" />
+                    </Position>
+                  </ReachPositionCondition>
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase7.Agent.Car2.Drive.completeState175" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase7.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="action.SSMS2.ACTION.Phase7.Agent.Car2.TurnLeft_Away.completeState176" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase7.Agent.Car2.TurnLeft_Away" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition165" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="6.868201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="ReachPositionCondition166" delay="0.0" conditionEdge="none">
+              <ByEntityCondition>
+                <TriggeringEntities triggeringEntitiesRule="any">
+                  <EntityRef entityRef="Car2" />
+                </TriggeringEntities>
+                <EntityCondition>
+                  <ReachPositionCondition tolerance="0.5">
+                    <Position>
+                      <LanePosition roadId="4" laneId="1" offset="0.0" s="2.0" />
+                    </Position>
+                  </ReachPositionCondition>
+                </EntityCondition>
+              </ByEntityCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition177" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.534868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase9.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase9.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P9">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P9.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase9.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_9_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_9_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition178" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition180" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.534868" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase8.Agent.Car2.stopTransition181" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase8.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition179" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.534868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase8.Agent.Car2.endTransition182" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase8.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition179" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.534868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase8.Agent.Car2.completeState183" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase8.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition179" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.534868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase8.Agent.Car2.Drive.stopTransition184" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase8.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition179" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.534868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase8.Agent.Car2.Drive.endTransition185" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase8.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition179" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.534868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase8.Agent.Car2.Drive.completeState186" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase8.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition179" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="7.534868" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition187" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.251535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase10.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase10.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P10">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P10.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase10.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_10_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_10_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition188" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition190" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.251535" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase9.Agent.Car2.stopTransition191" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase9.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition189" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.251535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase9.Agent.Car2.endTransition192" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase9.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition189" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.251535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase9.Agent.Car2.completeState193" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase9.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition189" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.251535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase9.Agent.Car2.Drive.stopTransition194" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase9.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition189" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.251535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase9.Agent.Car2.Drive.endTransition195" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase9.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition189" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.251535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase9.Agent.Car2.Drive.completeState196" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase9.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition189" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.251535" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition197" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase11.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase11.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P11">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P11.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase11.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_11_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_11_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition198" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition200" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.968201" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase10.Agent.Car2.stopTransition201" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase10.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition199" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase10.Agent.Car2.endTransition202" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase10.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition199" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase10.Agent.Car2.completeState203" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase10.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition199" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase10.Agent.Car2.Drive.stopTransition204" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase10.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition199" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase10.Agent.Car2.Drive.endTransition205" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase10.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition199" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase10.Agent.Car2.Drive.completeState206" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase10.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition199" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="8.968201" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition207" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="9.678984" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase12.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase12.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P12">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P12.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase12.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_12_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_12_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition208" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition210" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="9.678984" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase11.Agent.Car2.stopTransition211" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase11.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition209" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="9.678984" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase11.Agent.Car2.endTransition212" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase11.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition209" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="9.678984" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase11.Agent.Car2.completeState213" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase11.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition209" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="9.678984" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase11.Agent.Car2.Drive.stopTransition214" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase11.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition209" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="9.678984" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase11.Agent.Car2.Drive.endTransition215" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase11.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition209" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="9.678984" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase11.Agent.Car2.Drive.completeState216" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase11.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition209" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="9.678984" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition217" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="10.39565" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase13.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase13.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P13">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P13.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase13.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_13_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_13_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition218" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition220" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="10.39565" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase12.Agent.Car2.stopTransition221" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase12.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition219" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="10.39565" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase12.Agent.Car2.endTransition222" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase12.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition219" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="10.39565" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase12.Agent.Car2.completeState223" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase12.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition219" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="10.39565" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase12.Agent.Car2.Drive.stopTransition224" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase12.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition219" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="10.39565" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase12.Agent.Car2.Drive.endTransition225" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase12.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition219" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="10.39565" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase12.Agent.Car2.Drive.completeState226" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase12.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition219" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="10.39565" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition227" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.112317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase14.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase14.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P14">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P14.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase14.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_14_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_14_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition228" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition230" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.112317" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase13.Agent.Car2.stopTransition231" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase13.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition229" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.112317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase13.Agent.Car2.endTransition232" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase13.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition229" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.112317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase13.Agent.Car2.completeState233" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase13.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition229" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.112317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase13.Agent.Car2.Drive.stopTransition234" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase13.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition229" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.112317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase13.Agent.Car2.Drive.endTransition235" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase13.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition229" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.112317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase13.Agent.Car2.Drive.completeState236" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase13.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition229" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.112317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition237" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.895651" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase15.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase15.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P15">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P15.Drive_Towards">
+              <Action name="SSMS2.ACTION.Phase15.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_15_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_15_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition238" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition240" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.895651" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase14.Agent.Car2.stopTransition241" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase14.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition239" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.895651" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase14.Agent.Car2.endTransition242" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase14.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition239" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.895651" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase14.Agent.Car2.completeState243" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase14.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition239" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.895651" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase14.Agent.Car2.Drive.stopTransition244" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase14.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition239" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.895651" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase14.Agent.Car2.Drive.endTransition245" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase14.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition239" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.895651" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase14.Agent.Car2.Drive.completeState246" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase14.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition239" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="11.895651" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition247" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="12.612317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS2.ACT.Phase16.Agent.Car2">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase16.Actor.Car2">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car2" />
+          </Actors>
+          <Maneuver name="S2.ACar2.P16">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S2.ACar2.P16.Stop">
+              <Action name="SSMS2.ACTION.Phase16.Agent.Car2.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car2_2_16_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car2_2_16_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition248" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition250" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="12.612317" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase15.Agent.Car2.stopTransition251" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase15.Agent.Car2" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition249" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="12.612317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase15.Agent.Car2.endTransition252" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase15.Agent.Car2" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition249" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="12.612317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS2.ACT.Phase15.Agent.Car2.completeState253" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS2.ACT.Phase15.Agent.Car2" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition249" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="12.612317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase15.Agent.Car2.Drive.stopTransition254" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase15.Agent.Car2.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition249" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="12.612317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase15.Agent.Car2.Drive.endTransition255" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase15.Agent.Car2.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition249" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="12.612317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS2.ACTION.Phase15.Agent.Car2.Drive.completeState256" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS2.ACTION.Phase15.Agent.Car2.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition249" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="12.612317" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger></StopTrigger>
+      </Act>
+    </Story>
+    <StopTrigger>
+      <ConditionGroup>
+        <Condition name="CollisionCondition257" delay="0.0" conditionEdge="none">
+          <ByEntityCondition>
+            <TriggeringEntities triggeringEntitiesRule="any">
+              <EntityRef entityRef="Ego" />
+              <EntityRef entityRef="Car1" />
+              <EntityRef entityRef="Car2" />
+            </TriggeringEntities>
+            <EntityCondition>
+              <CollisionCondition>
+                <ByType type="vehicle" />
+              </CollisionCondition>
+            </EntityCondition>
+          </ByEntityCondition>
+        </Condition>
+      </ConditionGroup>
+    </StopTrigger>
+  </Storyboard>
+</OpenSCENARIO>

@@ -1,0 +1,23 @@
+Scenario overview:
+Version: 2.1
+Author: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/) BSI-Flex1889:v2.0'
+State: 'Final'
+
+There is no junction present. 
+
+There is 1 road, Road R1.
+Road R1 is a 100 to 200 'm' straight B road, a level plane.
+
+There is 1 lane on Road R1, Lane L1. Lane L1 has broken line. 
+There are streetlights on Road R1, there is vegetation on Road R1, there are buildings on Road R1.
+There are 3 vehicles and 1 pedestrian, vehicle ego, pedestrian PD1, vehicle TV1 and vehicle TV2. 
+Vehicle ego is at Road R1 and Lane L1.
+Pedestrian PD1 is at Road R1 and Lane L1, and pedestrian PD1 is at front right of vehicle ego with a distance of 26.8547 to 26.90424 'm'. 
+Vehicle TV1 is at Road R1 and Lane L1, and vehicle TV1 is at front right of vehicle ego with a distance of 23.082893 to 23.118782 'm'. 
+Vehicle TV2 is at Road R1 and Lane L1, and vehicle TV2 is at front right of vehicle ego with a distance of 17.80772 to 17.861078 'm'. 
+
+When vehicle ego is driving, pedestrian PD1 walks across vehicle ego at its front right with a distance, at a very slow speed of 3.0 to 3.3 'mph'. 
+vehicle TV1 stands back vehicle ego at its front right with a distance. 
+vehicle TV2 stands back vehicle ego at its front right with a distance. 
+
+The scenario takes place between 08:00 to 20:00, under a lighting condition of 100.0 to 25000.0 'lx' , and a cloud condition of 0 to 1 'oktas'.  

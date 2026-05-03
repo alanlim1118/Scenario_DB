@@ -1,0 +1,2 @@
+Door obstacle. The ego-vehicle encounters a parked vehicle opening a door into its lane
+and must maneuver to avoid it.

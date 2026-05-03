@@ -1,0 +1,3 @@
+Braking and lane changing. Longitudinal control after leading vehicle’s brake. The lead-
+ing vehicle decelerates suddenly due to an obstacle and the ego-vehicle must perform an
+emergency brake or an avoidance maneuver.

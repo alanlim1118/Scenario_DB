@@ -1,0 +1,1 @@
+Control loss: Control loss without previous action. The ego-vehicle loses control due to bad RAINY conditions on the road and it must recover, coming back to its original lane.

@@ -1,0 +1,384 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpenSCENARIO>
+	<FileHeader 
+		revMajor="1" 
+		revMinor="1" 
+		date="2024-07-16T13:48:22.7Z"
+		author="Verification and Validation Team, WMG"
+		description="This file has been auto-generated :v1.4"
+	/>
+	<ParameterDeclarations>
+		<ParameterDeclaration name="Ego_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_tOffset" parameterType="double" value="1.625">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-1.6399999999999997" />
+				<ValueConstraint rule="lessThan" value="4.89" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_sPosition" parameterType="double" value="10.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="10.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_speed" parameterType="double" value="8.89">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="8.89" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV1_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.08726646259971647" />
+			</ConstraintGroup>
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="6.19591884457987" />
+				<ValueConstraint rule="lessThan" value="6.283185307179586" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV1_init_tOffset" parameterType="double" value="4.125">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="3.625" />
+				<ValueConstraint rule="lessThan" value="4.625" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV1_init_sPosition" parameterType="double" value="110.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="110.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV1_init_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV2_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.08726646259971647" />
+			</ConstraintGroup>
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="6.19591884457987" />
+				<ValueConstraint rule="lessThan" value="6.283185307179586" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV2_init_tOffset" parameterType="double" value="-0.875">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-1.375" />
+				<ValueConstraint rule="lessThan" value="-0.375" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV2_init_sPosition" parameterType="double" value="110.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="110.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV2_init_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV2_1_1_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_azimuth" parameterType="double" value="3.141592653589793">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.39269908169872414" />
+				<ValueConstraint rule="lessThan" value="5.890486225480862" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_intensity" parameterType="double" value="17500.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="10000.0" />
+				<ValueConstraint rule="lessThan" value="25000.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_elevation" parameterType="double" value="0.7853981633974483">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="1.5707963267948966" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV1_1_1_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV1_1_1_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_wind_speed" parameterType="double" value="0.1">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.2" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TV2_1_1_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+	</ParameterDeclarations>
+
+	<CatalogLocations/>
+
+	<RoadNetwork>
+		<LogicFile filepath="822f1cb0-eafa-4481-9a3f-6c00ab89cba6.xodr" />
+	</RoadNetwork>
+
+	<Entities>
+		<ScenarioObject name="TV2">
+			<Vehicle name="TV2" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+		<ScenarioObject name="Ego">
+			<Vehicle name="Ego" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+		<ScenarioObject name="TV1">
+			<Vehicle name="TV1" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+	</Entities>
+	
+	<Storyboard>
+		<Init>
+			<Actions>
+				<GlobalAction>
+					<EnvironmentAction>
+						<Environment name="Env1">
+							<TimeOfDay animation="true" dateTime="2024-07-16T08:00:22.758+01:00"/>
+							<Weather cloudState="free">
+								<Sun intensity="$environment_init_sun_intensity" azimuth="$environment_init_sun_azimuth" elevation="$environment_init_sun_elevation" />
+								<Precipitation precipitationType="dry" precipitationIntensity="0.0" />
+								<Wind direction="0.0" speed="$environment_init_wind_speed" />
+							</Weather>
+						</Environment>
+					</EnvironmentAction>
+				</GlobalAction>
+				<Private entityRef="Ego">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="-1" s="$Ego_init_sPosition" offset="$Ego_init_tOffset">
+									<Orientation h="$Ego_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$Ego_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+				<Private entityRef="TV1">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="-1" s="$TV1_init_sPosition" offset="$TV1_init_tOffset">
+									<Orientation h="$TV1_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$TV1_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+				<Private entityRef="TV2">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="-1" s="$TV2_init_sPosition" offset="$TV2_init_tOffset">
+									<Orientation h="$TV2_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$TV2_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+			</Actions>
+		</Init>
+		<Story name="SSMS1">
+			<Act name="SSMS1.ACT.Phase1.Agent.TV1">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.TV1">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="TV1"/>
+					</Actors>
+					<Maneuver name="S1.ATV1.P1">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ATV1.P1.Stopped">
+							<Action name="SSMS1.ACTION.Phase1.Agent.TV1.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$TV1_1_1_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.0" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="TrivialCondition.1" delay ="0" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase1.Agent.TV2">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.TV2">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="TV2"/>
+					</Actors>
+					<Maneuver name="S1.ATV2.P1">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ATV2.P1.Stopped">
+							<Action name="SSMS1.ACTION.Phase1.Agent.TV2.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$TV2_1_1_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.2" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="TrivialCondition.3" delay ="0" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+		</Story>
+		<StopTrigger>
+			<ConditionGroup>
+			<Condition name="CollisionCondition.4" delay ="0" conditionEdge="none">
+				<ByEntityCondition>
+					<TriggeringEntities triggeringEntitiesRule="any">
+						<EntityRef entityRef="Ego" />
+						<EntityRef entityRef="TV1" />
+						<EntityRef entityRef="TV2" />
+					</TriggeringEntities>
+					<EntityCondition>
+						<CollisionCondition>
+							<ByType type="vehicle"/>
+						</CollisionCondition>
+					</EntityCondition>
+				</ByEntityCondition>
+			</Condition>
+			</ConditionGroup>
+			<ConditionGroup>	
+				<Condition name="TC.5" delay="0.0" conditionEdge="none">
+					<ByValueCondition>
+						<SimulationTimeCondition value="40" rule="greaterOrEqual" />
+					</ByValueCondition>
+				</Condition>
+			</ConditionGroup>
+		</StopTrigger>
+	</Storyboard>
+	
+</OpenSCENARIO>

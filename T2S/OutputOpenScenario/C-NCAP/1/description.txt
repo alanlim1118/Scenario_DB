@@ -1,0 +1,2 @@
+AEB function test. The front vehicle is stationary and the ego vehicle is driving behind it
+to test its AEB function.

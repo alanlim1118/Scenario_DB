@@ -1,0 +1,3 @@
+Right turn at an intersection with crossing traffic. The ego-vehicle is performing a right
+turn at an intersection, yielding to crossing traffic (oncoming from the left intersection). This
+scenario occurs at both signalized and non-signalized junctions.

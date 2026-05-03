@@ -1,0 +1,17 @@
+Scenario overview:
+Version: 2.1
+Author: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/) BSI-Flex1889:v2.0'
+State: 'Final'
+
+
+There is a junction, Junction ST1, which has road connections with Road R1 and Road R2. Road R1 to Road R2 is straight ahead.
+There are 2 roads, Road R1 and Road R2. 
+Road R1 is a 25 to 50 'm' straight B road, a level plane. 
+Road R2 is a 50 to 100 'm' straight B road, a level plane.
+
+There are 2 lanes on Road R1, Lane L1 and Lane L2. The travel direction between Lane L1 and Lane L2 is the opposite. Lane L1 has no lane markings, Lane L2 has no lane markings. 
+There are 2 lanes on Road R2, Lane L1 and Lane L2. The travel direction between Lane L1 and Lane L2 is the opposite. Lane L1 has no lane markings, Lane L2 has no lane markings. 
+There are streetlights on Road R1, there is vegetation on Road R1, there are buildings on Road R1, there are streetlights on Road R2, there is vegetation on Road R2, there are buildings on Road R2.
+
+
+The scenario takes place between 08:00 to 20:00, under a lighting condition of 100.0 to 25000.0 'lx' , and a cloud condition of 0 to 1 'oktas'.  

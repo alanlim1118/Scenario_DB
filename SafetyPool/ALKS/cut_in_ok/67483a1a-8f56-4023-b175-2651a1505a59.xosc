@@ -1,0 +1,549 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpenSCENARIO>
+	<FileHeader 
+		revMajor="1" 
+		revMinor="1" 
+		date="2024-07-16T11:20:36.8Z"
+		author="Verification and Validation Team, WMG"
+		description="This file has been auto-generated :v1.4"
+	/>
+	<ParameterDeclarations>
+		<ParameterDeclaration name="Ego_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_tOffset" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_sPosition" parameterType="double" value="9990.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="9990.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_speed" parameterType="double" value="16.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="16.5" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.08726646259971647" />
+			</ConstraintGroup>
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="6.19591884457987" />
+				<ValueConstraint rule="lessThan" value="6.283185307179586" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_init_tOffset" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_init_sPosition" parameterType="double" value="9910.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="9905.0" />
+				<ValueConstraint rule="lessThan" value="9915.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_init_speed" parameterType="double" value="11.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="10" />
+				<ValueConstraint rule="lessThan" value="12" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_1_3_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-0.1" />
+				<ValueConstraint rule="lessThan" value="0.1" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_1_2_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-0.1" />
+				<ValueConstraint rule="lessThan" value="0.1" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_azimuth" parameterType="double" value="3.141592653589793">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.39269908169872414" />
+				<ValueConstraint rule="lessThan" value="5.890486225480862" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_1_1_speed" parameterType="double" value="11.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="10.0" />
+				<ValueConstraint rule="lessThan" value="12.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_intensity" parameterType="double" value="17500.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="10000.0" />
+				<ValueConstraint rule="lessThan" value="25000.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_elevation" parameterType="double" value="0.3490658503988659">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.17453292519943295" />
+				<ValueConstraint rule="lessThan" value="0.5235987755982988" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_wind_speed" parameterType="double" value="0.1">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.2" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_1_2_speed" parameterType="double" value="15.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="14.0" />
+				<ValueConstraint rule="lessThan" value="16.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_1_3_speed" parameterType="double" value="15.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="14.0" />
+				<ValueConstraint rule="lessThan" value="16.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="CutInVehicle_1_1_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-0.1" />
+				<ValueConstraint rule="lessThan" value="0.1" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+	</ParameterDeclarations>
+
+	<CatalogLocations/>
+
+	<RoadNetwork>
+		<LogicFile filepath="67483a1a-8f56-4023-b175-2651a1505a59.xodr" />
+	</RoadNetwork>
+
+	<Entities>
+		<ScenarioObject name="CutInVehicle">
+			<Vehicle name="CutInVehicle" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+		<ScenarioObject name="Ego">
+			<Vehicle name="Ego" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+	</Entities>
+	
+	<Storyboard>
+		<Init>
+			<Actions>
+				<GlobalAction>
+					<EnvironmentAction>
+						<Environment name="Env1">
+							<TimeOfDay animation="true" dateTime="2024-07-16T03:00:36.816+01:00"/>
+							<Weather cloudState="free">
+								<Sun intensity="$environment_init_sun_intensity" azimuth="$environment_init_sun_azimuth" elevation="$environment_init_sun_elevation" />
+								<Precipitation precipitationType="dry" precipitationIntensity="0.0" />
+								<Wind direction="0.0" speed="$environment_init_wind_speed" />
+							</Weather>
+						</Environment>
+					</EnvironmentAction>
+				</GlobalAction>
+				<Private entityRef="Ego">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="2" s="$Ego_init_sPosition" offset="$Ego_init_tOffset">
+									<Orientation h="$Ego_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$Ego_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+				<Private entityRef="CutInVehicle">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="3" s="$CutInVehicle_init_sPosition" offset="$CutInVehicle_init_tOffset">
+									<Orientation h="$CutInVehicle_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$CutInVehicle_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+			</Actions>
+		</Init>
+		<Story name="SSMS1">
+			<Act name="SSMS1.ACT.Phase1.Agent.CutInVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.CutInVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="CutInVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ACutInVehicle.P1">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ACutInVehicle.P1.Drive_Away">
+							<Action name="SSMS1.ACTION.Phase1.Agent.CutInVehicle.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$CutInVehicle_1_1_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$CutInVehicle_1_1_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.0" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="TrivialCondition.1" delay ="0" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+					<ConditionGroup>
+					<Condition name="SC1.2" delay ="0" conditionEdge="none">
+						<ByEntityCondition>
+							<TriggeringEntities triggeringEntitiesRule="any">
+								<EntityRef entityRef="CutInVehicle" />
+							</TriggeringEntities>
+							<EntityCondition>
+								<RelativeDistanceCondition entityRef="Ego" relativeDistanceType="longitudinal" rule="lessOrEqual" value="30" coordinateSystem="entity" freespace="true" />
+							</EntityCondition>
+						</ByEntityCondition>
+					</Condition>
+					</ConditionGroup>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase2.Agent.CutInVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase2.Actor.CutInVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="CutInVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ACutInVehicle.P2">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ACutInVehicle.P2.LaneChangeLeft_CutIn">
+							<Action name="SSMS1.ACTION.Phase2.Agent.CutInVehicle.LaneChangeLeft">
+								<PrivateAction>
+									<LateralAction>
+										<LaneChangeAction>
+											<LaneChangeActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<LaneChangeTarget>
+												<RelativeTargetLane entityRef="CutInVehicle" value="1"/>
+											</LaneChangeTarget>
+										</LaneChangeAction>
+									</LateralAction>
+								</PrivateAction>
+							</Action>
+							<Action name="SSMS1.ACTION.Phase2.Agent.CutInVehicle.Drive">
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$CutInVehicle_1_2_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$CutInVehicle_1_2_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.3" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.CutInVehicle.stopTransition.5" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.CutInVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.4" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="CutInVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="Ego" relativeDistanceType="longitudinal" rule="lessOrEqual" value="30" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.CutInVehicle.endTransition.6" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.CutInVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.4" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="CutInVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="Ego" relativeDistanceType="longitudinal" rule="lessOrEqual" value="30" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.CutInVehicle.completeState.7" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.CutInVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.4" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="CutInVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="Ego" relativeDistanceType="longitudinal" rule="lessOrEqual" value="30" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.CutInVehicle.Drive.stopTransition.8" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.CutInVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.4" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="CutInVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="Ego" relativeDistanceType="longitudinal" rule="lessOrEqual" value="30" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.CutInVehicle.Drive.endTransition.9" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.CutInVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.4" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="CutInVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="Ego" relativeDistanceType="longitudinal" rule="lessOrEqual" value="30" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.CutInVehicle.Drive.completeState.10" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.CutInVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.4" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="CutInVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="Ego" relativeDistanceType="longitudinal" rule="lessOrEqual" value="30" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase3.Agent.CutInVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase3.Actor.CutInVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="CutInVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ACutInVehicle.P3">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ACutInVehicle.P3.Drive_Away">
+							<Action name="SSMS1.ACTION.Phase3.Agent.CutInVehicle.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$CutInVehicle_1_3_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$CutInVehicle_1_3_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.11" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.CutInVehicle.stopTransition.12" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.CutInVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.CutInVehicle.endTransition.13" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.CutInVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.CutInVehicle.completeState.14" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.CutInVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.CutInVehicle.Drive.stopTransition.15" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.CutInVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.CutInVehicle.LaneChangeLeft.stopTransition.16" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.CutInVehicle.LaneChangeLeft" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.CutInVehicle.Drive.endTransition.17" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.CutInVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.CutInVehicle.LaneChangeLeft.endTransition.18" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.CutInVehicle.LaneChangeLeft" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.CutInVehicle.Drive.completeState.19" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.CutInVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.CutInVehicle.LaneChangeLeft.completeState.20" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.CutInVehicle.LaneChangeLeft" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+		</Story>
+		<StopTrigger>
+			<ConditionGroup>
+			<Condition name="CollisionCondition.21" delay ="0" conditionEdge="none">
+				<ByEntityCondition>
+					<TriggeringEntities triggeringEntitiesRule="any">
+						<EntityRef entityRef="Ego" />
+						<EntityRef entityRef="CutInVehicle" />
+					</TriggeringEntities>
+					<EntityCondition>
+						<CollisionCondition>
+							<ByType type="vehicle"/>
+						</CollisionCondition>
+					</EntityCondition>
+				</ByEntityCondition>
+			</Condition>
+			</ConditionGroup>
+			<ConditionGroup>	
+				<Condition name="TC.22" delay="0.0" conditionEdge="none">
+					<ByValueCondition>
+						<SimulationTimeCondition value="40" rule="greaterOrEqual" />
+					</ByValueCondition>
+				</Condition>
+			</ConditionGroup>
+		</StopTrigger>
+	</Storyboard>
+	
+</OpenSCENARIO>

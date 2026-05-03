@@ -1,0 +1,1667 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpenSCENARIO>
+	<FileHeader 
+		revMajor="1" 
+		revMinor="1" 
+		date="2024-07-16T11:20:37.0Z"
+		author="Verification and Validation Team, WMG"
+		description="This file has been auto-generated :v1.4"
+	/>
+	<ParameterDeclarations>
+		<ParameterDeclaration name="Ego_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_tOffset" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_sPosition" parameterType="double" value="9990.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="9990.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_speed" parameterType="double" value="16.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="16.5" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.08726646259971647" />
+			</ConstraintGroup>
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="6.19591884457987" />
+				<ValueConstraint rule="lessThan" value="6.283185307179586" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_init_tOffset" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_init_sPosition" parameterType="double" value="9490.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="9485.0" />
+				<ValueConstraint rule="lessThan" value="9495.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_init_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.08726646259971647" />
+			</ConstraintGroup>
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="6.19591884457987" />
+				<ValueConstraint rule="lessThan" value="6.283185307179586" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_init_tOffset" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_init_sPosition" parameterType="double" value="9475.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="9470.0" />
+				<ValueConstraint rule="lessThan" value="9480.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_init_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.08726646259971647" />
+			</ConstraintGroup>
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="6.19591884457987" />
+				<ValueConstraint rule="lessThan" value="6.283185307179586" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_init_tOffset" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_init_sPosition" parameterType="double" value="9957.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="9955.0" />
+				<ValueConstraint rule="lessThan" value="9960.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_init_speed" parameterType="double" value="16.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="16" />
+				<ValueConstraint rule="lessThan" value="17" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_1_speed" parameterType="double" value="16.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="16.0" />
+				<ValueConstraint rule="lessThan" value="17.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_elevation" parameterType="double" value="0.3490658503988659">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.17453292519943295" />
+				<ValueConstraint rule="lessThan" value="0.5235987755982988" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_3_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-0.1" />
+				<ValueConstraint rule="lessThan" value="0.1" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_1_2_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_1_1_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_1_3_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_1_3_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_1_3_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_1_2_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_1_1_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_1_2_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking2_1_1_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_azimuth" parameterType="double" value="3.141592653589793">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.39269908169872414" />
+				<ValueConstraint rule="lessThan" value="5.890486225480862" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_3_speed" parameterType="double" value="16.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="16.0" />
+				<ValueConstraint rule="lessThan" value="17.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_intensity" parameterType="double" value="17500.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="10000.0" />
+				<ValueConstraint rule="lessThan" value="25000.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_1_2_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_1_1_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_1_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-0.1" />
+				<ValueConstraint rule="lessThan" value="0.1" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_2_speed" parameterType="double" value="16.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="16.0" />
+				<ValueConstraint rule="lessThan" value="17.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_wind_speed" parameterType="double" value="0.1">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.2" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_2_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-0.1" />
+				<ValueConstraint rule="lessThan" value="0.1" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="TargetBlocking_1_3_speed" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+	</ParameterDeclarations>
+
+	<CatalogLocations/>
+
+	<RoadNetwork>
+		<LogicFile filepath="a925b8c3-cd0a-429e-9008-e60e0bdd1735.xodr" />
+	</RoadNetwork>
+
+	<Entities>
+		<ScenarioObject name="TargetBlocking">
+			<Vehicle name="TargetBlocking" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+		<ScenarioObject name="TargetBlocking2">
+			<Vehicle name="TargetBlocking2" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+		<ScenarioObject name="Ego">
+			<Vehicle name="Ego" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+		<ScenarioObject name="LeadVehicle">
+			<Vehicle name="LeadVehicle" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+	</Entities>
+	
+	<Storyboard>
+		<Init>
+			<Actions>
+				<GlobalAction>
+					<EnvironmentAction>
+						<Environment name="Env1">
+							<TimeOfDay animation="true" dateTime="2024-07-16T03:00:37.94+01:00"/>
+							<Weather cloudState="free">
+								<Sun intensity="$environment_init_sun_intensity" azimuth="$environment_init_sun_azimuth" elevation="$environment_init_sun_elevation" />
+								<Precipitation precipitationType="dry" precipitationIntensity="0.0" />
+								<Wind direction="0.0" speed="$environment_init_wind_speed" />
+							</Weather>
+						</Environment>
+					</EnvironmentAction>
+				</GlobalAction>
+				<Private entityRef="Ego">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="2" s="$Ego_init_sPosition" offset="$Ego_init_tOffset">
+									<Orientation h="$Ego_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$Ego_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+				<Private entityRef="TargetBlocking">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="2" s="$TargetBlocking_init_sPosition" offset="$TargetBlocking_init_tOffset">
+									<Orientation h="$TargetBlocking_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$TargetBlocking_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+				<Private entityRef="TargetBlocking2">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="2" s="$TargetBlocking2_init_sPosition" offset="$TargetBlocking2_init_tOffset">
+									<Orientation h="$TargetBlocking2_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$TargetBlocking2_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+				<Private entityRef="LeadVehicle">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="2" s="$LeadVehicle_init_sPosition" offset="$LeadVehicle_init_tOffset">
+									<Orientation h="$LeadVehicle_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$LeadVehicle_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+			</Actions>
+		</Init>
+		<Story name="SSMS1">
+			<Act name="SSMS1.ACT.Phase1.Agent.TargetBlocking">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.TargetBlocking">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="TargetBlocking"/>
+					</Actors>
+					<Maneuver name="S1.ATargetBlocking.P1">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ATargetBlocking.P1.Stop">
+							<Action name="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$TargetBlocking_1_1_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.0" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="TrivialCondition.1" delay ="0" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase1.Agent.TargetBlocking2">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.TargetBlocking2">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="TargetBlocking2"/>
+					</Actors>
+					<Maneuver name="S1.ATargetBlocking2.P1">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ATargetBlocking2.P1.Stop">
+							<Action name="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$TargetBlocking2_1_1_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.2" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="TrivialCondition.3" delay ="0" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase1.Agent.LeadVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.LeadVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="LeadVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ALeadVehicle.P1">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ALeadVehicle.P1.Drive_Away">
+							<Action name="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$LeadVehicle_1_1_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$LeadVehicle_1_1_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.4" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="TrivialCondition.5" delay ="0" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+					<ConditionGroup>
+					<Condition name="SC1.6" delay ="0" conditionEdge="none">
+						<ByEntityCondition>
+							<TriggeringEntities triggeringEntitiesRule="any">
+								<EntityRef entityRef="LeadVehicle" />
+							</TriggeringEntities>
+							<EntityCondition>
+								<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+							</EntityCondition>
+						</ByEntityCondition>
+					</Condition>
+					</ConditionGroup>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase2.Agent.TargetBlocking">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase2.Actor.TargetBlocking">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="TargetBlocking"/>
+					</Actors>
+					<Maneuver name="S1.ATargetBlocking.P2">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ATargetBlocking.P2.Stop">
+							<Action name="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$TargetBlocking_1_2_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.7" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.stopTransition.9" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.stopTransition.10" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.stopTransition.11" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.8" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.endTransition.12" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.endTransition.13" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.endTransition.14" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.8" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.completeState.15" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.completeState.16" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.completeState.17" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.8" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.stopTransition.18" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.stopTransition.19" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.stopTransition.20" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.8" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.endTransition.21" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.endTransition.22" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.endTransition.23" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.8" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.completeState.24" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.completeState.25" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.completeState.26" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC2.8" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase2.Agent.TargetBlocking2">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase2.Actor.TargetBlocking2">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="TargetBlocking2"/>
+					</Actors>
+					<Maneuver name="S1.ATargetBlocking2.P2">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ATargetBlocking2.P2.Stop">
+							<Action name="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$TargetBlocking2_1_2_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.27" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.stopTransition.29" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.stopTransition.30" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.stopTransition.31" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC3.28" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.endTransition.32" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.endTransition.33" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.endTransition.34" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC3.28" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.completeState.35" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.completeState.36" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.completeState.37" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC3.28" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.stopTransition.38" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.stopTransition.39" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.stopTransition.40" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC3.28" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.endTransition.41" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.endTransition.42" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.endTransition.43" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC3.28" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.completeState.44" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.completeState.45" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.completeState.46" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC3.28" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase2.Agent.LeadVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase2.Actor.LeadVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="LeadVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ALeadVehicle.P2">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ALeadVehicle.P2.LaneChangeLeft_CutOut">
+							<Action name="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft">
+								<PrivateAction>
+									<LateralAction>
+										<LaneOffsetAction continuous="false">
+											<LaneOffsetActionDynamics dynamicsShape="sinusoidal" maxLateralAcc="4.6"/>
+											<LaneOffsetTarget>
+												<AbsoluteTargetLaneOffset value="-3.5"/>
+											</LaneOffsetTarget>
+										</LaneOffsetAction>
+									</LateralAction>
+								</PrivateAction>
+							</Action>
+							<Action name="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive">
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$LeadVehicle_1_2_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$LeadVehicle_1_2_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.47" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.stopTransition.49" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.stopTransition.50" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.stopTransition.51" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC4.48" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.endTransition.52" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.endTransition.53" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.endTransition.54" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC4.48" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking.completeState.55" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.TargetBlocking2.completeState.56" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.TargetBlocking2" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.completeState.57" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC4.48" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.stopTransition.58" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.stopTransition.59" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.stopTransition.60" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC4.48" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.endTransition.61" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.endTransition.62" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.endTransition.63" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC4.48" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive.completeState.64" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive.completeState.65" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.TargetBlocking2.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.completeState.66" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="SC4.48" delay ="0" conditionEdge="none">
+							<ByEntityCondition>
+								<TriggeringEntities triggeringEntitiesRule="any">
+									<EntityRef entityRef="LeadVehicle" />
+								</TriggeringEntities>
+								<EntityCondition>
+									<RelativeDistanceCondition entityRef="TargetBlocking" relativeDistanceType="longitudinal" rule="lessOrEqual" value="50" coordinateSystem="entity" freespace="true" />
+								</EntityCondition>
+							</ByEntityCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+					<ConditionGroup>
+					<Condition name="SC5.67" delay ="0" conditionEdge="none">
+						<ByEntityCondition>
+							<TriggeringEntities triggeringEntitiesRule="any">
+								<EntityRef entityRef="LeadVehicle" />
+							</TriggeringEntities>
+							<EntityCondition>
+								<DistanceCondition freespace="false" coordinateSystem="lane" relativeDistanceType="lateral" rule="greaterOrEqual" value="3.5">
+									<Position>
+										<LanePosition roadId="1" laneId="2" offset="0.0" s="0.0"/>
+									</Position>
+								</DistanceCondition>
+							</EntityCondition>
+						</ByEntityCondition>
+					</Condition>
+					</ConditionGroup>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase3.Agent.TargetBlocking">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase3.Actor.TargetBlocking">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="TargetBlocking"/>
+					</Actors>
+					<Maneuver name="S1.ATargetBlocking.P3">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ATargetBlocking.P3.Stop">
+							<Action name="SSMS1.ACTION.Phase3.Agent.TargetBlocking.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$TargetBlocking_1_3_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.68" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.stopTransition.70" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.stopTransition.71" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.stopTransition.72" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.endTransition.73" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.endTransition.74" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.endTransition.75" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.completeState.76" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.completeState.77" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.completeState.78" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.stopTransition.79" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.stopTransition.80" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.stopTransition.81" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.stopTransition.82" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.endTransition.83" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.endTransition.84" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.endTransition.85" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.endTransition.86" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.completeState.87" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.completeState.88" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.completeState.89" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.completeState.90" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase3.Agent.TargetBlocking2">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase3.Actor.TargetBlocking2">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="TargetBlocking2"/>
+					</Actors>
+					<Maneuver name="S1.ATargetBlocking2.P3">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ATargetBlocking2.P3.Stop">
+							<Action name="SSMS1.ACTION.Phase3.Agent.TargetBlocking2.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="4.6" dynamicsDimension="time"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$TargetBlocking2_1_3_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.91" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.stopTransition.93" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.stopTransition.94" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.stopTransition.95" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.endTransition.96" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.endTransition.97" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.endTransition.98" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.completeState.99" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.completeState.100" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.completeState.101" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.stopTransition.102" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.stopTransition.103" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.stopTransition.104" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.stopTransition.105" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.endTransition.106" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.endTransition.107" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.endTransition.108" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.endTransition.109" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.completeState.110" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.completeState.111" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.completeState.112" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.completeState.113" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase3.Agent.LeadVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase3.Actor.LeadVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="LeadVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ALeadVehicle.P3">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ALeadVehicle.P3.Drive_Away">
+							<Action name="SSMS1.ACTION.Phase3.Agent.LeadVehicle.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$LeadVehicle_1_3_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$LeadVehicle_1_3_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.114" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.stopTransition.116" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.stopTransition.117" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.stopTransition.118" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.endTransition.119" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.endTransition.120" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.endTransition.121" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking.completeState.122" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.TargetBlocking2.completeState.123" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.TargetBlocking2" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.completeState.124" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.stopTransition.125" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.stopTransition.126" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.stopTransition.127" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.stopTransition.128" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.endTransition.129" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.endTransition.130" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.endTransition.131" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.endTransition.132" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive.completeState.133" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive.completeState.134" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.TargetBlocking2.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.completeState.135" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft.completeState.136" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.LaneChangeLeft" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+		</Story>
+		<StopTrigger>
+			<ConditionGroup>
+			<Condition name="CollisionCondition.137" delay ="0" conditionEdge="none">
+				<ByEntityCondition>
+					<TriggeringEntities triggeringEntitiesRule="any">
+						<EntityRef entityRef="Ego" />
+						<EntityRef entityRef="TargetBlocking" />
+						<EntityRef entityRef="TargetBlocking2" />
+						<EntityRef entityRef="LeadVehicle" />
+					</TriggeringEntities>
+					<EntityCondition>
+						<CollisionCondition>
+							<ByType type="vehicle"/>
+						</CollisionCondition>
+					</EntityCondition>
+				</ByEntityCondition>
+			</Condition>
+			</ConditionGroup>
+			<ConditionGroup>	
+				<Condition name="TC.138" delay="0.0" conditionEdge="none">
+					<ByValueCondition>
+						<SimulationTimeCondition value="40" rule="greaterOrEqual" />
+					</ByValueCondition>
+				</Condition>
+			</ConditionGroup>
+		</StopTrigger>
+	</Storyboard>
+	
+</OpenSCENARIO>

@@ -1,0 +1,25 @@
+Scenario overview:
+Version: 2.1
+Author: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/) BSI-Flex1889:v2.0'
+State: 'Final'
+
+
+There is a T-Junction, Junction J1, which has road connections with Road R1, Road R2 and Road R3. Road R1 to Road R2 is straight ahead, Road R1 to Road R3 is to the right, Road R2 to Road R3 is to the right.
+There are 3 roads, Road R1, Road R2 and Road R3. 
+Road R1 is a 126.44 to 126.44 'm' straight minor road, a level plane.
+Road R2 is a 126.44 to 126.44 'm' straight minor road, a level plane. 
+Road R3 is a 184.44 to 184.44 'm' straight minor road, a level plane.
+
+There are 2 lanes on Road R1, Lane L1 and Lane L2. The travel direction between Lane L1 and Lane L2 is the opposite. Lane L1 has broken line, Lane L2 has broken line. 
+There are 2 lanes on Road R2, Lane L1 and Lane L2. The travel direction between Lane L1 and Lane L2 is the opposite. Lane L1 has broken line, Lane L2 has broken line. 
+There are 2 lanes on Road R3, Lane L1 and Lane L2. The travel direction between Lane L1 and Lane L2 is the opposite. Lane L1 has broken line, Lane L2 has broken line. 
+Road R1, Road R2 and Road R3 have wet surface.
+There is 1 vehicle, vehicle ego, car Car1 and car Car2. 
+Vehicle ego is at Road R3 and Lane L2.
+Car Car1 is at Road R3 and Lane L2, and car Car1 is at front of null with a distance of 161.54816 to 161.54816 'm'. 
+Car Car2 is at Road R2 and Lane L2, and car Car2 is at front of null with a distance of 120.9078 to 120.9078 'm'. 
+
+When vehicle ego is stopped, car Car1 stands back vehicle ego at its front with a distance. And then car Car1 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car1 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car1 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car1 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car1 turns left away from vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car1 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car1 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car1 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car1 stands back vehicle ego at its front with a distance. 
+When vehicle ego is stopped, car Car2 stands back vehicle ego at its front with a distance. And then car Car2 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car2 turns left away from vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car2 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car2 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car2 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car2 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car2 drives towards vehicle ego at its front with a distance, at a very high speed of 67.1 to 67.1 'mph'. And then car Car2 stands back vehicle ego at its front with a distance. 
+
+The scenario takes place between 12:00 to 12:59, under a lighting condition of 100.0 to 25000.0 'lx' , and a cloud condition of 2 to 8 'oktas'. With a snowfall visibility level of 0.1 to 0.1 'km' (heavy snow). 

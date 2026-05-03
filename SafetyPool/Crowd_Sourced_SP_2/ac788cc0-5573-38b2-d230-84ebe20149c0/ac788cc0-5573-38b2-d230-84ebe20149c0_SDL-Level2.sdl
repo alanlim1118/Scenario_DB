@@ -1,0 +1,231 @@
+VERSION : 0.7.3 
+AUTHOR : "WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)" 
+EXTENSION : None SOURCE : "SourceGeneral" 
+
+SCENERY ELEMENTS : 
+DO : Map - roads and junctions network [ Scene1 ] as : 
+Junctions : J1 : Junction type [ T-Junction ] as [ J1 ] which has [ No ] connection control and [ 3 ] connection with [ R1 , R2 , R3 ] 
+Angles between roads [ R1 -> R2 , R1 -> R3 , R2 -> R3 ] [ 0 to 0 , 270 to 270 , 270 to 270 ] 
+Road lane connections [ R1 . L1 -> R2 . L1 + R3 . L1 , R2 . L-1 -> R1 . L-1 + R3 . L1 , R3 . L-1 -> R1 . L-1 + R2 . L1 ] 
+Dimensions [ Width : 37.12 to 37.12 , Depth : 37.12 to 37.12 ] J2 : Junction type [ T-Junction ] as [ J2 ] which has [ No ] connection control and [ 4 ] connection with [ R1 , R4 , R5 , R6 ] 
+Angles between roads [ R1 -> R4 , R1 -> R5 , R4 -> R5 , R1 -> R6 , R4 -> R6 , R5 -> R6 ] [ 180 to 180 , 270 to 270 , 270 to 270 , 90 to 90 , 90 to 90 , 90 to 90 ] 
+Road lane connections [ R1 . L1 -> R4 . L1 + R5 . L1 + R6 . L1 , R4 . L-1 -> R1 . L-1 + R5 . L1 + R6 . L1 , R5 . L-1 -> R1 . L-1 + R4 . L1 + R6 . L1 , R6 . L-1 -> R1 . L-1 + R4 . L1 + R5 . L1 ] 
+Dimensions [ Width : 37.12 to 37.12 , Depth : 37.12 to 37.12 ] J3 : Junction type [ T-Junction ] as [ J3 ] which has [ No ] connection control and [ 5 ] connection with [ R1 , R7 , R8 , R9 , R10 ] 
+Angles between roads [ R1 -> R7 , R1 -> R8 , R7 -> R8 , R1 -> R9 , R7 -> R9 , R8 -> R9 , R1 -> R10 , R7 -> R10 , R8 -> R10 , R9 -> R10 ] [ 180 to 180 , 0 to 0 , 0 to 0 , 270 to 270 , 270 to 270 , 270 to 270 , 90 to 90 , 90 to 90 , 90 to 90 , 90 to 90 ] 
+Road lane connections [ R1 . L1 -> R7 . L1 + R8 . L1 + R9 . L1 + R10 . L1 , R7 . L-1 -> R1 . L-1 + R8 . L1 + R9 . L1 + R10 . L1 , R8 . L-1 -> R1 . L-1 + R7 . L1 + R9 . L1 + R10 . L1 , R9 . L-1 -> R1 . L-1 + R7 . L1 + R8 . L1 + R10 . L1 , R10 . L-1 -> R1 . L-1 + R7 . L1 + R8 . L1 + R9 . L1 ] 
+Dimensions [ Width : 37.12 to 37.12 , Depth : 37.12 to 37.12 ] J4 : Junction type [ T-Junction ] as [ J4 ] which has [ No ] connection control and [ 4 ] connection with [ R1 , R11 , R12 , R13 ] 
+Angles between roads [ R1 -> R11 , R1 -> R12 , R11 -> R12 , R1 -> R13 , R11 -> R13 , R12 -> R13 ] [ 180 to 180 , 0 to 0 , 0 to 0 , 270 to 270 , 270 to 270 , 270 to 270 ] 
+Road lane connections [ R1 . L1 -> R11 . L1 + R12 . L1 + R13 . L1 , R11 . L-1 -> R1 . L-1 + R12 . L1 + R13 . L1 , R12 . L-1 -> R1 . L-1 + R11 . L1 + R13 . L1 , R13 . L-1 -> R1 . L-1 + R11 . L1 + R12 . L1 ] 
+Dimensions [ Width : 37.12 to 37.12 , Depth : 37.12 to 37.12 ] J5 : Junction type [ T-Junction ] as [ J5 ] which has [ No ] connection control and [ 3 ] connection with [ R1 , R14 , R15 ] 
+Angles between roads [ R1 -> R14 , R1 -> R15 , R14 -> R15 ] [ 0 to 0 , 90 to 90 , 90 to 90 ] 
+Road lane connections [ R1 . L1 -> R14 . L1 + R15 . L1 , R14 . L-1 -> R1 . L-1 + R15 . L1 , R15 . L-1 -> R1 . L-1 + R14 . L1 ] 
+Dimensions [ Width : 37.12 to 37.12 , Depth : 37.12 to 37.12 ] 
+
+Roads : R1 : 
+START 
+Road type [ Minor road ] as [ R1 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R1 . L1 , R1 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ S0 : Straight , C1 : Curved , S2 : Straight , C3 : Curved , S4 : Straight ] with curvature radius of [ S0 : N/A , C1 : -14.5 to -14.5 , S2 : N/A , C3 : -14.5 to -14.5 , S4 : N/A ] 
+Vertical road geometry [ Level plane ] 
+Length [ S0 : 130.5 to 130.5 , C1 : 22.776547 to 22.776547 , S2 : 203 to 203 , C3 : 22.776547 to 22.776547 , S4 : 140.94 to 140.94 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R2 : 
+START 
+Road type [ Minor road ] as [ R2 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R2 . L1 , R2 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R3 : 
+START 
+Road type [ Minor road ] as [ R3 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R3 . L1 , R3 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 184.44 to 184.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R4 : 
+START 
+Road type [ Minor road ] as [ R4 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R4 . L1 , R4 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ S0 : Straight , C1 : Curved , S2 : Straight , C3 : Curved , S4 : Straight ] with curvature radius of [ S0 : N/A , C1 : 14.5 to 14.5 , S2 : N/A , C3 : 14.5 to 14.5 , S4 : N/A ] 
+Vertical road geometry [ Level plane ] 
+Length [ S0 : 140.94 to 140.94 , C1 : 22.776547 to 22.776547 , S2 : 203 to 203 , C3 : 22.776547 to 22.776547 , S4 : 130.5 to 130.5 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R5 : 
+START 
+Road type [ Minor road ] as [ R5 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R5 . L1 , R5 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 68.44 to 68.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R6 : 
+START 
+Road type [ Minor road ] as [ R6 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R6 . L1 , R6 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 68.44 to 68.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R7 : 
+START 
+Road type [ Minor road ] as [ R7 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R7 . L1 , R7 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 184.44 to 184.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R8 : 
+START 
+Road type [ Minor road ] as [ R8 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R8 . L1 , R8 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ S0 : Straight , C1 : Curved , S2 : Straight ] with curvature radius of [ S0 : N/A , C1 : 14.5 to 14.5 , S2 : N/A ] 
+Vertical road geometry [ Level plane ] 
+Length [ S0 : 256.94 to 256.94 , C1 : 22.776547 to 22.776547 , S2 : 304.5 to 304.5 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R9 : 
+START 
+Road type [ Minor road ] as [ R9 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R9 . L1 , R9 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R10 : 
+START 
+Road type [ Minor road ] as [ R10 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R10 . L1 , R10 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R11 : 
+START 
+Road type [ Minor road ] as [ R11 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R11 . L1 , R11 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 121.8 to 121.8 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R12 : 
+START 
+Road type [ Minor road ] as [ R12 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R12 . L1 , R12 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 121.8 to 121.8 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R13 : 
+START 
+Road type [ Minor road ] as [ R13 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R13 . L1 , R13 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ S0 : Straight , C1 : Curved , S2 : Straight ] with curvature radius of [ S0 : N/A , C1 : 14.5 to 14.5 , S2 : N/A ] 
+Vertical road geometry [ Level plane ] 
+Length [ S0 : 310.3 to 310.3 , C1 : 22.776547 to 22.776547 , S2 : 246.5 to 246.5 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R14 : 
+START 
+Road type [ Minor road ] as [ R14 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R14 . L1 , R14 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R15 : 
+START 
+Road type [ Minor road ] as [ R15 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R15 . L1 , R15 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+DYNAMIC ELEMENTS : 
+INITIAL : Vehicle [ Ego ] in [ R15 . L-1 ] at a speed of [ 0 to 0 ] 
+	AND Car [ Car1 ] in [ R3 . L-1 ] with a [ Longitudinal ] offset of [ 161.548158 to 161.548158 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] 
+	AND Pedestrian [ Pedestrian2 ] in [ R1 . L1 ] with a [ Longitudinal ] offset of [ 522.112367 to 522.112367 ] AND with a [ Lateral ] offset of [ 6.0125 to 6.0125 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] AND 
+	Global timer [ T1 ] = [ 0 ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Car1 ] 
+	PHASE 1 : [ Stop ] [ - , 0 to 0 mph , 0 to 0 ] [ Ego : 0 to 0 mph , F ] WHILE : [ T1 ] <= [ 0 ] 
+	PHASE 2 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.183333 ] 
+	PHASE 3 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.9 ] 
+	PHASE 4 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 2.616667 ] 
+	PHASE 5 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 3.25 ] 
+	PHASE 6 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Pedestrian2 ] 
+	PHASE 1 : [ Follow_Path ] [ - , 3 to 3 mph , 10 to 10 ] [ Ego : 3 to 3 mph , F ] [ via Path2 ] WHILE : [ T1 ] <= [ 3.25 ] 
+	PHASE 2 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+END
+
+ PATH : [ Path2 ] Step Size [ 4.833333 to 4.833333 ] STEPS : Step Step 
+
+ENVIRONMENT ELEMENTS : 
+DO : [ Env1 ] 
+Cloudiness [ 2 to 8 ] 
+Rainfall [ None : N/A ] 
+Snowfall [ Heavy Snow : 0.1 to 0.1 ] 
+Time of the day [ 12:00 to 12:59 ] 
+Illumination [ Day ] with [ Sun ] as light source

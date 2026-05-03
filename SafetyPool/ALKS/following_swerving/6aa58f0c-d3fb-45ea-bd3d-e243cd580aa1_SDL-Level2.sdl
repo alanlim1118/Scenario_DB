@@ -1,0 +1,54 @@
+VERSION: 8.1
+EXTENSION: None
+AUTHOR: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)'
+
+SCENERY ELEMENTS:
+DO: Map - roads and junctions network [Network1] as: 
+Junctions: None
+Roads:
+R1: 
+START
+Road type [Motorway] as [R1] with zone as [N/A] AND speed limit of [N/A] in an [N/A] environment with 
+ Number of lanes [3] as [R1.L1, R1.L2, R1.L3] 
+ Road traffic direction [Right-handed] 
+ Lane type [Traffic lane]    
+ Lane markings [Broken line] 
+ Horizontal road geometry [Straight] 
+ Vertical road geometry [Level plane] 
+ Transverse road geometry [Divided] 
+ Length [9000 to 11000] AND Lane width [3.4 to 3.7] 
+END
+
+DYNAMIC ELEMENTS:
+INITIAL: 	Vehicle [Ego] in [R1.L2] 
+		AND Vehicle [LeadVehicle] in [R1.L2] 
+			with a [Longitudinal] offset of [30 to 35]
+			AND at relative position [F] with relative heading angle [-5 to 5] to [Ego] 
+		AND Global timer [T1] = [0] #global timer does not reset  
+		AND Local timer [t1] = [0] #local timer reset after each PHASE
+WHEN: [Ego] is [Going_Ahead]
+	DO: [LeadVehicle]
+		PHASE 1: [Drive_Away][-, 15 to 17, -0.1 to 0.1][Ego: 0 to 1, F] 
+			WHILE: [t1] < [5]
+		PHASE 2: [LaneChangeLeft_CutOut][-, 15 to 17, -0.1 to 0.1][Ego: 0 to 1, FSL]
+			WHILE: [LeadVehicle] [Lateral] offset to [R1.L2] < [1]
+		PHASE 3: [Drive_Away][-, 15 to 17, -0.1 to 0.1][Ego: 0 to 1, FSL]
+			WHILE: [t1] < [5]
+		PHASE 4: [LaneChangeRight_CutIn][-, 15 to 17, -0.1 to 0.1][Ego: 0 to 1, FSL]
+		PHASE 5: [LaneChangeRight_CutOut][-, 15 to 17, -0.1 to 0.1][Ego: 0 to 1, FSR]
+			WHILE: [LeadVehicle] [Lateral] offset to [R1.L2]>[-1]
+		PHASE 6: [Drive_Away][-, 15 to 17, -0.1 to 0.1][Ego: 0 to 1, FSR]
+			WHILE: [t1] < [5]
+		PHASE 7: [LaneChangeLeft_CutIn][-, 15 to 17, -0.1 to 0.1][Ego: 0 to 1, FSR]
+		PHASE 8: [Drive_Away][-, 15 to 17, -0.1 to 0.1][Ego: 0 to 1, F]
+END: [T1] == [40]
+
+ENVIRONMENT ELEMENTS:
+DO: [Env1]
+  Wind [0 to 0.2]
+  Cloudiness [0 to 1]
+  Particulates [None]
+  Rainfall [None: N/A]
+  Snowfall [None: N/A]
+  Time of the day [03:00 to 06:00]
+  Illumination [Day] with [Sun] as light source at [10 to 30] degree elevation AND [F] position

@@ -1,0 +1,2 @@
+Unprotected left turn. The ego vehicle wants to turn left, but the traffic car is coming from
+the opposite intersection.

@@ -1,0 +1,52 @@
+VERSION: 8.1
+EXTENSION: None
+AUTHOR: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)'
+
+SCENERY ELEMENTS:
+DO: Map -roads and junctions network [Network1] as:
+Junctions: None
+Roads:
+R1: 
+START
+Road type [Distributor road] as [R1] with zone as [N/A] AND speed limit of [50] in an [Urban] environment with  
+Number of lanes [1] as [R1.L-1] 
+Road traffic direction [Right-handed] 
+Lane type [Traffic lane] 
+Lane markings [Broken line] 
+Horizontal road geometry [Straight] 
+Vertical road geometry [Level plane]
+Transverse road geometry [Pavement]
+Length [100 to 120] AND Lane width [4.4 to 4.6]  
+END
+
+DYNAMIC ELEMENTS:
+INITIAL: 	Vehicle [Ego] in [R1.L-1] 
+		AND Cyclist [Cyc1] in [R1.L-1] with a  [Lateral] offset of [-3.9 to -4.1]
+		AND with a [Longitudinal] offset of [15.37 to 15.39]
+		AND at relative position [FSR] with relative heading angle [85 to 95] to [Ego] 
+		AND Vehicle [TV1] in [R1.L-1] with a  [Lateral] offset of [-2.9 to -3.1]
+		AND with a [Longitudinal] offset of [10.74 to 10.76]
+		AND at relative position [FSR] with relative heading angle [0 to 5] to [Ego]
+		AND Vehicle [TV2] in [R1.L-1] with a  [Lateral] offset of [-2.9 to -3.1]
+		AND with a [Longitudinal] offset of [5.44 to 5.46]
+		AND at relative position [FSR] with relative heading angle [0 to 5] to [Ego]
+		AND Global timer [T1] = [0]
+WHEN: [Ego] is [Going_Ahead] 
+	DO: [Cyc1]
+		PHASE 1: [Walk_Cross][-, 2.67 to 2.87, 0 to 0][Ego: -6.02 to -6.22, FSR]
+	AND: [TV1]
+		PHASE 1: [Stop][-, 0 to 0, 0 to 0][Ego: -8.89 to -8.89, FSR]
+	AND: [TV2]
+		PHASE 1: [Stop][-, 0 to 0, 0 to 0][Ego: -8.89 to -8.89, FSR]
+END: [T1] == [40]
+	OR Collision
+
+ENVIRONMENT ELEMENTS:
+DO: [Env1]
+  Wind [0 to 0.2]
+  Cloudiness [0 to 1]
+  Particulates [None]
+  Rainfall [None: N/A]
+  Snowfall [None: N/A]
+  Time of the day [08:00 to 20:00]
+  Illumination [Day] with [Sun] as light source at [0 to 90] degree elevation AND [F] position

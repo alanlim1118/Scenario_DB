@@ -1,0 +1,2 @@
+Highway exit. The ego-vehicle must cross a lane of moving traffic to exit the highway at
+an off-ramp.

@@ -1,0 +1,46 @@
+VERSION : 0.7.2 
+AUTHOR : "WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)" 
+EXTENSION : None SOURCE : "SourceGeneral" 
+
+SCENERY ELEMENTS : 
+DO : Map - roads and junctions network [ Scene1 ] as : 
+Junctions : None 
+
+Roads : R1 : 
+START 
+Road type [ Minor road ] as [ R1 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R1 . L1 , R1 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Dry ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 174 to 174 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+DYNAMIC ELEMENTS : 
+INITIAL : Vehicle [ Ego ] in [ R1 . L-1 ] at a speed of [ 0 to 0 ] 
+	AND Car [ Car1 ] in [ R1 . L-1 ] with a [ Longitudinal ] offset of [ 51.50669 to 51.50669 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] 
+	AND Car [ Car2 ] in [ R1 . L-1 ] with a [ Longitudinal ] offset of [ 93.108158 to 93.108158 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] AND 
+	Global timer [ T1 ] = [ 0 ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Car1 ] 
+	PHASE 1 : [ Stop ] [ - , 0 to 0 mph , 0 to 0 ] [ Ego : 0 to 0 mph , F ] WHILE : [ T1 ] <= [ 0 ] 
+	PHASE 2 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.24995 ] 
+	PHASE 3 : [ LaneChangeRight_Away ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 3.966508 ] 
+	PHASE 4 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 4.683146 ] 
+	PHASE 5 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 4.699812 ] 
+	PHASE 6 : [ LaneChangeLeft_Away ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 6.616402 ] 
+	PHASE 7 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Car2 ] 
+	PHASE 1 : [ Stop ] [ - , 0 to 0 mph , 0 to 0 ] [ Ego : 0 to 0 mph , F ] WHILE : [ T1 ] <= [ 0 ] 
+	PHASE 2 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+END
+
+ENVIRONMENT ELEMENTS : 
+DO : [ Env1 ] 
+Cloudiness [ 0 to 8 ] 
+Rainfall [ None : N/A ] 
+Time of the day [ 12:00 to 12:59 ] 
+Illumination [ Day ] with [ Sun ] as light source

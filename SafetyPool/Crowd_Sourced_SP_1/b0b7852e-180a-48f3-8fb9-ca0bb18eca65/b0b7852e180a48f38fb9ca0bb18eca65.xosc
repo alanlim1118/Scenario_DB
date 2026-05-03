@@ -1,0 +1,348 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="1" date="2025-10-13T09:59:12.8Z" author="Verification and Validation Team, WMG" description="This file has been auto-generated :v1.5" />
+  <ParameterDeclarations>
+    <ParameterDeclaration name="Ego_init_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Ego_init_heading" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Ego_init_tOffset" parameterType="double" value="-0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="-0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Ego_init_sPosition" parameterType="double" value="116.44">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="116.44" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_init_heading" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_init_tOffset" parameterType="double" value="-0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="-0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_init_sPosition" parameterType="double" value="16.66838899999999">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="16.66838899999999" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_init_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_2_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_2_acceleration" parameterType="double" value="-100.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="-100.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="environment_init_sun_intensity" parameterType="double" value="17500.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="greaterOrEqual" value="10000.0" />
+        <ValueConstraint rule="lessThan" value="25000.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_1_acceleration" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+    <ParameterDeclaration name="Car1_1_1_speed" parameterType="double" value="0.0">
+      <ConstraintGroup>
+        <ValueConstraint rule="equalTo" value="0.0" />
+      </ConstraintGroup>
+    </ParameterDeclaration>
+  </ParameterDeclarations>
+  <CatalogLocations />
+  <RoadNetwork>
+    <LogicFile filepath="b0b7852e180a48f38fb9ca0bb18eca65.xodr" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="Ego">
+      <Vehicle name="Ego" vehicleCategory="car">
+        <ParameterDeclarations />
+        <BoundingBox>
+          <Center x="1.4" y="0.0" z="0.8" />
+          <Dimensions width="2.0" length="4.2" height="1.6" />
+        </BoundingBox>
+        <Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200" />
+        <Axles>
+          <FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5" />
+          <RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5" />
+        </Axles>
+        <Properties />
+      </Vehicle>
+      <ObjectController />
+    </ScenarioObject>
+    <ScenarioObject name="Car1">
+      <Vehicle name="Car1" vehicleCategory="car">
+        <ParameterDeclarations />
+        <BoundingBox>
+          <Center x="1.4" y="0.0" z="0.8" />
+          <Dimensions width="2.0" length="4.2" height="1.6" />
+        </BoundingBox>
+        <Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200" />
+        <Axles>
+          <FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5" />
+          <RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5" />
+        </Axles>
+        <Properties />
+      </Vehicle>
+      <ObjectController />
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <GlobalAction>
+          <EnvironmentAction>
+            <Environment name="Env1">
+              <TimeOfDay animation="true" dateTime="2025-10-13T12:00:13.16Z" />
+              <Weather cloudState="cloudy">
+                <Sun intensity="$environment_init_sun_intensity" azimuth="0.0" elevation="0" />
+                <Precipitation precipitationType="dry" precipitationIntensity="0.0" />
+                <Wind direction="0.0" speed="0.0" />
+              </Weather>
+            </Environment>
+          </EnvironmentAction>
+        </GlobalAction>
+        <Private entityRef="Ego">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <LanePosition roadId="4" laneId="-1" s="$Ego_init_sPosition" offset="$Ego_init_tOffset">
+                  <Orientation h="$Ego_init_heading" type="relative" />
+                </LanePosition>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$Ego_init_speed" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="Car1">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <LanePosition roadId="3" laneId="-1" s="$Car1_init_sPosition" offset="$Car1_init_tOffset">
+                  <Orientation h="$Car1_init_heading" type="relative" />
+                </LanePosition>
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="$Car1_init_speed" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Story name="SSMS1">
+      <Act name="SSMS1.ACT.Phase1.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P1">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P1.Stop">
+              <Action name="SSMS1.ACTION.Phase1.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_1_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_1_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition1" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition2" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="TimerCondition3" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+      <Act name="SSMS1.ACT.Phase2.Agent.Car1">
+        <ManeuverGroup maximumExecutionCount="1" name="Phase2.Actor.Car1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="Car1" />
+          </Actors>
+          <Maneuver name="S1.ACar1.P2">
+            <ParameterDeclarations />
+            <Event maximumExecutionCount="1" priority="parallel" name="S1.ACar1.P2.Stop">
+              <Action name="SSMS1.ACTION.Phase2.Agent.Car1.Drive">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="sinusoidal" value="$Car1_1_2_acceleration" dynamicsDimension="rate" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="$Car1_1_2_speed" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="TimerCondition4" delay="0.0" conditionEdge="none">
+                    <ByValueCondition>
+                      <SimulationTimeCondition value="0.0" rule="greaterOrEqual" />
+                    </ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase1.Agent.Car1.stopTransition6" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.Car1" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase1.Agent.Car1.endTransition7" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.Car1" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="act.SSMS1.ACT.Phase1.Agent.Car1.completeState8" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.Car1" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase1.Agent.Car1.Drive.stopTransition9" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.Car1.Drive" state="stopTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase1.Agent.Car1.Drive.endTransition10" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.Car1.Drive" state="endTransition" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+          <ConditionGroup>
+            <Condition name="action.SSMS1.ACTION.Phase1.Agent.Car1.Drive.completeState11" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.Car1.Drive" state="completeState" />
+              </ByValueCondition>
+            </Condition>
+            <Condition name="TimerCondition5" delay="0.0" conditionEdge="none">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger></StopTrigger>
+      </Act>
+    </Story>
+    <StopTrigger>
+      <ConditionGroup>
+        <Condition name="CollisionCondition12" delay="0.0" conditionEdge="none">
+          <ByEntityCondition>
+            <TriggeringEntities triggeringEntitiesRule="any">
+              <EntityRef entityRef="Ego" />
+              <EntityRef entityRef="Car1" />
+            </TriggeringEntities>
+            <EntityCondition>
+              <CollisionCondition>
+                <ByType type="vehicle" />
+              </CollisionCondition>
+            </EntityCondition>
+          </ByEntityCondition>
+        </Condition>
+      </ConditionGroup>
+    </StopTrigger>
+  </Storyboard>
+</OpenSCENARIO>

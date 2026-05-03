@@ -1,0 +1,18 @@
+Scenario overview:
+Version: 2.1
+Author: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/) BSI-Flex1889:v2.0'
+State: 'Final'
+
+There is no junction present. 
+
+There is 1 road, Road R1.
+Road R1 is a 9000 to 11000 'm' straight motorway, a level plane.
+
+There are 3 lanes on Road R1, Lane L1, Lane L2 and Lane L3. The travel direction between Lane L1 and Lane L2 is the same, the travel direction between Lane L2 and Lane L3 is the same. Lane L1 has broken line, Lane L2 has broken line, Lane L3 has broken line. 
+There are 2 vehicles, vehicle ego and vehicle CutInVehicle. 
+Vehicle ego is at Road R1 and Lane L2.
+Vehicle CutInVehicle is at Road R1 and Lane L3, and vehicle CutInVehicle is at front of vehicle ego with a distance of 75.0 to 85.0 'm'. 
+
+When vehicle ego is driving, vehicle CutInVehicle drives away from vehicle ego at its front right with a distance, at a normal speed of 22.4 to 26.8 'mph'. And then vehicle CutInVehicle changes lane left cut-in towards vehicle ego at its front right with a distance, at a high speed of 31.3 to 35.8 'mph'. And then vehicle CutInVehicle drives away from vehicle ego at its front with a distance, at a high speed of 31.3 to 35.8 'mph'. 
+
+The scenario takes place between 03:00 to 06:00, under a lighting condition of 100.0 to 25000.0 'lx' , and a cloud condition of 0 to 1 'oktas'.  

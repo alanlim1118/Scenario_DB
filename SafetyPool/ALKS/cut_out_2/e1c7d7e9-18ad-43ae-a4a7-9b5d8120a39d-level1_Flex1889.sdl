@@ -1,0 +1,20 @@
+Scenario overview:
+Version: 2.1
+Author: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/) BSI-Flex1889:v2.0'
+State: 'Final'
+
+There is no junction present. 
+
+There is 1 road, Road R1.
+Road R1 is a 9000 to 11000 'm' straight motorway, a level plane.
+
+There are 3 lanes on Road R1, Lane L1, Lane L2 and Lane L3. The travel direction between Lane L1 and Lane L2 is the same, the travel direction between Lane L2 and Lane L3 is the same. Lane L1 has broken line, Lane L2 has broken line, Lane L3 has broken line. 
+There are 3 vehicles, vehicle ego, vehicle TargetBlocking and vehicle LeadVehicle. 
+Vehicle ego is at Road R1 and Lane L2.
+Vehicle TargetBlocking is at Road R1 and Lane L2, and vehicle TargetBlocking is at front of vehicle ego with a distance of 495.0 to 505.0 'm'. 
+Vehicle LeadVehicle is at Road R1 and Lane L2, and vehicle LeadVehicle is at front of vehicle ego with a distance of 30.0 to 35.0 'm'. 
+
+When vehicle ego is driving, vehicle TargetBlocking stands back vehicle ego at its front with a distance. And then vehicle TargetBlocking stands back vehicle ego at its front with a distance. And then vehicle TargetBlocking stands back vehicle ego at its front with a distance. 
+vehicle LeadVehicle drives away from vehicle ego at its front with a distance, at a high speed of 35.8 to 38.0 'mph'. And then vehicle LeadVehicle changes lane left cut-out from vehicle ego at its front left with a distance, at a high speed of 35.8 to 38.0 'mph'. And then vehicle LeadVehicle drives away from vehicle ego at its front left with a distance, at a high speed of 35.8 to 38.0 'mph'. 
+
+The scenario takes place between 03:00 to 06:00, under a lighting condition of 100.0 to 25000.0 'lx' , and a cloud condition of 0 to 1 'oktas'.  

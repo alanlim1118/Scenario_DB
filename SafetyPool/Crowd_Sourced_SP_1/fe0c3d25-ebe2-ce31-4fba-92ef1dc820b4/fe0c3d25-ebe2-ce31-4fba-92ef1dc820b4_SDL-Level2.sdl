@@ -1,0 +1,72 @@
+VERSION : 0.7.2 
+AUTHOR : "WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)" 
+EXTENSION : None SOURCE : "SourceGeneral" 
+
+SCENERY ELEMENTS : 
+DO : Map - roads and junctions network [ Scene1 ] as : 
+Junctions : J1 : Junction type [ T-Junction ] as [ J1 ] which has [ No ] connection control and [ 3 ] connection with [ R1 , R2 , R3 ] 
+Angles between roads [ R1 -> R2 , R1 -> R3 , R2 -> R3 ] [ 0 to 0 , 270 to 270 , 270 to 270 ] 
+Road lane connections [ R1 . L-1 -> R2 . L-1 + R3 . L-1 , R2 . L1 -> R1 . L1 + R3 . L-1 , R3 . L1 -> R1 . L1 + R2 . L-1 ] 
+Dimensions [ Width : 37.12 to 37.12 , Depth : 37.12 to 37.12 ] 
+
+Roads : R1 : 
+START 
+Road type [ Minor road ] as [ R1 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R1 . L1 , R1 . L-1 ] 
+Road traffic direction [ Right-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R2 : 
+START 
+Road type [ Minor road ] as [ R2 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R2 . L1 , R2 . L-1 ] 
+Road traffic direction [ Right-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R3 : 
+START 
+Road type [ Minor road ] as [ R3 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R3 . L1 , R3 . L-1 ] 
+Road traffic direction [ Right-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 184.44 to 184.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+DYNAMIC ELEMENTS : 
+INITIAL : Vehicle [ Ego ] in [ R3 . L-1 ] at a speed of [ 0 to 0 ] 
+	AND Car [ Car1 ] in [ R3 . L1 ] with a [ Longitudinal ] offset of [ 142.471592 to 142.471592 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] 
+	AND Pedestrian [ Pedestrian2 ] in [ R1 . L1 ] with a [ Longitudinal ] offset of [ 2.119273 to 2.119273 ] AND with a [ Lateral ] offset of [ 6.0125 to 6.0125 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] AND 
+	Global timer [ T1 ] = [ 0 ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Car1 ] 
+	PHASE 1 : [ Stop ] [ - , 0 to 0 mph , 0 to 0 ] [ Ego : 0 to 0 mph , F ] WHILE : [ T1 ] <= [ 0 ] 
+	PHASE 2 : [ Drive_Towards ] [ - , 50 to 50 mph , 10 to 10 ] [ Ego : 50 to 50 mph , F ] WHILE : [ T1 ] <= [ 1.169373 ] 
+	PHASE 3 : [ LaneChangeLeft_Away ] [ - , 50 to 50 mph , 10 to 10 ] [ Ego : 50 to 50 mph , F ] WHILE : [ T1 ] <= [ 2.134 ] 
+	PHASE 4 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Pedestrian2 ] 
+	PHASE 1 : [ Follow_Path ] [ - , 3 to 3 mph , 10 to 10 ] [ Ego : 3 to 3 mph , F ] [ via Path2 ] WHILE : [ T1 ] <= [ 2.134 ] 
+	PHASE 2 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+END
+
+ PATH : [ Path2 ] Step Size [ 4.833333 to 4.833333 ] STEPS : Step Step 
+
+ENVIRONMENT ELEMENTS : 
+DO : [ Env1 ] 
+Cloudiness [ 2 to 8 ] 
+Rainfall [ Moderate Rain : 6 to 6 ] 
+Time of the day [ 12:00 to 12:59 ] 
+Illumination [ Day ] with [ Sun ] as light source

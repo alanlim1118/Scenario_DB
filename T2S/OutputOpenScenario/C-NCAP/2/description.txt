@@ -1,0 +1,2 @@
+Vehicle crossing. The ego vehicle is driving normally, and a traffic car suddenly drives out
+of the side intersection, testing its obstacle avoidance ability.

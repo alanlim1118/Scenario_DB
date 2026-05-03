@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="7" version="1.7" />
+  <road id="1" junction="-1" length="1095.776547" name="R1" rule="LHT">
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="0.0" length="478.5" s="0.0" x="0.0" y="0.0">
+        <line />
+      </geometry>
+      <geometry hdg="0.0" length="22.776547" s="478.5" x="478.5" y="0.0">
+        <arc curvature="-0.06896551724137931" />
+      </geometry>
+      <geometry hdg="4.712388962352" length="594.5" s="501.276547" x="493.0" y="-14.500000261474007">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="broken" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+</OpenDRIVE>

@@ -1,0 +1,48 @@
+VERSION : 0.7.2 
+AUTHOR : "WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)" 
+EXTENSION : None SOURCE : "SourceGeneral" 
+
+SCENERY ELEMENTS : 
+DO : Map - roads and junctions network [ Scene1 ] as : 
+Junctions : J1 : Junction type [ T-Junction ] as [ J1 ] which has [ No ] connection control and [ 2 ] connection with [ R1 , R2 ] 
+Angles between roads [ R1 -> R2 ] [ 0 to 0 ] 
+Road lane connections [ R1 . L1 -> R2 . L1 , R2 . L-1 -> R1 . L-1 ] 
+Dimensions [ Width : 37.12 to 37.12 , Depth : 37.12 to 37.12 ] 
+
+Roads : R1 : 
+START 
+Road type [ Minor road ] as [ R1 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R1 . L1 , R1 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Dry ] 
+Horizontal road geometry [ S0 : Straight , C1 : Curved , S2 : Straight , C3 : Curved , S4 : Straight , C5 : Curved , S6 : Straight , C7 : Curved , S8 : Straight ] with curvature radius of [ S0 : N/A , C1 : -14.5 to -14.5 , S2 : N/A , C3 : -14.5 to -14.5 , S4 : N/A , C5 : -14.5 to -14.5 , S6 : N/A , C7 : -14.5 to -14.5 , S8 : N/A ] 
+Vertical road geometry [ Level plane ] 
+Length [ S0 : 14.5 to 14.5 , C1 : 22.776547 to 22.776547 , S2 : 145 to 145 , C3 : 22.776547 to 22.776547 , S4 : 87 to 87 , C5 : 22.776547 to 22.776547 , S6 : 145 to 145 , C7 : 22.776547 to 22.776547 , S8 : 24.94 to 24.94 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R2 : 
+START 
+Road type [ Minor road ] as [ R2 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R2 . L1 , R2 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Dry ] 
+Horizontal road geometry [ S0 : Straight , C1 : Curved , S2 : Straight , C3 : Curved , S4 : Straight , C5 : Curved , S6 : Straight , C7 : Curved , S8 : Straight ] with curvature radius of [ S0 : N/A , C1 : 14.5 to 14.5 , S2 : N/A , C3 : 14.5 to 14.5 , S4 : N/A , C5 : 14.5 to 14.5 , S6 : N/A , C7 : 14.5 to 14.5 , S8 : N/A ] 
+Vertical road geometry [ Level plane ] 
+Length [ S0 : 24.94 to 24.94 , C1 : 22.776547 to 22.776547 , S2 : 145 to 145 , C3 : 22.776547 to 22.776547 , S4 : 87 to 87 , C5 : 22.776547 to 22.776547 , S6 : 145 to 145 , C7 : 22.776547 to 22.776547 , S8 : 14.5 to 14.5 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+DYNAMIC ELEMENTS : 
+INITIAL : Vehicle [ Ego ] in [ R2 . L-1 ] at a speed of [ 0 to 0 ] AND 
+	Global timer [ T1 ] = [ 0 ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : AUTO 
+END
+
+ENVIRONMENT ELEMENTS : 
+DO : [ Env1 ] 
+Cloudiness [ 0 to 8 ] 
+Rainfall [ None : N/A ] 
+Time of the day [ 12:00 to 12:59 ] 
+Illumination [ Day ] with [ Sun ] as light source

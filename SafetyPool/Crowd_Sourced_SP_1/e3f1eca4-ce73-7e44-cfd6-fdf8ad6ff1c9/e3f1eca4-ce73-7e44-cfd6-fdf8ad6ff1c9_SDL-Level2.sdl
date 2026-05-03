@@ -1,0 +1,67 @@
+VERSION : 0.7.1 
+AUTHOR : "WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)" 
+EXTENSION : None SOURCE : "SourceGeneral" 
+
+SCENERY ELEMENTS : 
+DO : Map - roads and junctions network [ Scene1 ] as : 
+Junctions : None 
+
+Roads : R1 : 
+START 
+Road type [ Minor road ] as [ R1 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 4 ] as [ R1 . L1 , R1 . L2 , R1 . L-1 , R1 . L-2 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Dry ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 406 to 406 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+DYNAMIC ELEMENTS : 
+INITIAL : Vehicle [ Ego ] in [ R1 . L-1 ] at a speed of [ 0 to 0 ] 
+	AND Car [ Car1 ] in [ R1 . L1 ] with a [ Longitudinal ] offset of [ 246.250766 to 246.250766 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] 
+	AND Car [ Car2 ] in [ R1 . L-1 ] with a [ Longitudinal ] offset of [ 15.179701 to 15.179701 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] AND 
+	Global timer [ T1 ] = [ 0 ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Car1 ] 
+	PHASE 1 : [ Stop ] [ - , 0 to 0 mph , 0 to 0 ] [ Ego : 0 to 0 mph , F ] WHILE : [ T1 ] <= [ 0 ] 
+	PHASE 2 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.183286 ] 
+	PHASE 3 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.899924 ] 
+	PHASE 4 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 2.616562 ] 
+	PHASE 5 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 3.399864 ] 
+	PHASE 6 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 4.116502 ] 
+	PHASE 7 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 4.83314 ] 
+	PHASE 8 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 5.549778 ] 
+	PHASE 9 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 6.266416 ] 
+	PHASE 10 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 6.983054 ] 
+	PHASE 11 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 7.766356 ] 
+	PHASE 12 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 8.482994 ] 
+	PHASE 13 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 9.199632 ] 
+	PHASE 14 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Car2 ] 
+	PHASE 1 : [ Stop ] [ - , 0 to 0 mph , 0 to 0 ] [ Ego : 0 to 0 mph , F ] WHILE : [ T1 ] <= [ 0 ] 
+	PHASE 2 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.183286 ] 
+	PHASE 3 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.966588 ] 
+	PHASE 4 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 2.683226 ] 
+	PHASE 5 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 3.399864 ] 
+	PHASE 6 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 4.116502 ] 
+	PHASE 7 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 4.83314 ] 
+	PHASE 8 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 5.549778 ] 
+	PHASE 9 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 6.33308 ] 
+	PHASE 10 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 7.049718 ] 
+	PHASE 11 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 7.766356 ] 
+	PHASE 12 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 8.482994 ] 
+	PHASE 13 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 9.199632 ] 
+	PHASE 14 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 9.91627 ] 
+	PHASE 15 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 10.699572 ] 
+	PHASE 16 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+END
+
+ENVIRONMENT ELEMENTS : 
+DO : [ Env1 ] 
+Cloudiness [ 0 to 8 ] 
+Rainfall [ None : N/A ] 
+Time of the day [ 12:00 to 12:59 ] 
+Illumination [ Day ] with [ Sun ] as light source

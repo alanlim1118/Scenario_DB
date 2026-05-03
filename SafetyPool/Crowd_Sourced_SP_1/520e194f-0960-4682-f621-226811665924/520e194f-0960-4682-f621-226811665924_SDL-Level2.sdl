@@ -1,0 +1,131 @@
+VERSION : 0.7.1 
+AUTHOR : "WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)" 
+EXTENSION : None SOURCE : "SourceCrashIncident" 
+
+SCENERY ELEMENTS : 
+DO : Map - roads and junctions network [ Scene1 ] as : 
+Junctions : J1 : Junction type [ T-Junction ] as [ J1 ] which has [ No ] connection control and [ 3 ] connection with [ R1 , R2 , R3 ] 
+Angles between roads [ R1 -> R2 , R1 -> R3 , R2 -> R3 ] [ 0 to 0 , 270 to 270 , 270 to 270 ] 
+Road lane connections [ R1 . L1 -> R2 . L1 + R3 . L1 , R2 . L-1 -> R1 . L-1 + R3 . L1 , R3 . L-1 -> R1 . L-1 + R2 . L1 ] 
+Dimensions [ Width : 37.12 to 37.12 , Depth : 37.12 to 37.12 ] RA2 : Junction type [ Normal roundabout ] as [ RA2 ] which has [ No ] connection control and [ 3 ] connection with [ R4 , R5 , R6 ] 
+Angles between roads [ R4 -> R5 , R4 -> R6 , R5 -> R6 ] [ 0 to 0 , 270 to 270 , 270 to 270 ] 
+Road lane connections [ R4 . L1 -> R5 . L1 + R6 . L1 , R5 . L-1 -> R4 . L-1 + R6 . L1 , R6 . L-1 -> R4 . L-1 + R5 . L1 ] 
+Dimensions [ Diameter : 37.12 to 37.12 ] 
+
+Roads : R1 : 
+START 
+Road type [ Minor road ] as [ R1 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R1 . L1 , R1 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R2 : 
+START 
+Road type [ Minor road ] as [ R2 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R2 . L1 , R2 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R3 : 
+START 
+Road type [ Minor road ] as [ R3 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R3 . L1 , R3 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 126.44 to 126.44 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R4 : 
+START 
+Road type [ Minor road ] as [ R4 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R4 . L1 , R4 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 5.8 to 5.8 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R5 : 
+START 
+Road type [ Minor road ] as [ R5 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R5 . L1 , R5 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 5.8 to 5.8 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+ R6 : 
+START 
+Road type [ Minor road ] as [ R6 ] with zone as [ N/A ] AND speed limit of [ 30 ] in a [ Urban ] environment with 
+Number of lanes [ 2 ] as [ R6 . L1 , R6 . L-1 ] 
+Road traffic direction [ Left-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Wet ] 
+Horizontal road geometry [ Straight ] 
+Vertical road geometry [ Level plane ] 
+Length [ 121.8 to 121.8 ] AND Lane width [ 3.7 to 3.7 ] 
+END
+
+DYNAMIC ELEMENTS : 
+INITIAL : Vehicle [ Ego ] in [ R6 . L-1 ] at a speed of [ 0 to 0 ] 
+	AND Car [ Car1 ] in [ R3 . L-1 ] with a [ Longitudinal ] offset of [ 113.086433 to 113.086433 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] 
+	AND Car [ Car2 ] in [ R2 . L-1 ] with a [ Longitudinal ] offset of [ 102.057801 to 102.057801 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] 
+	AND Pedestrian [ Pedestrian3 ] in [ R3 . L-1 ] with a [ Longitudinal ] offset of [ 64.996458 to 64.996458 ] AND with a [ Lateral ] offset of [ 6.0125 to 6.0125 ] AND at relative position [ F ] with relative heading angle [ 0 to 0 ] to [ RoadStart ] AND 
+	Global timer [ T1 ] = [ 0 ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Car1 ] 
+	PHASE 1 : [ Stop ] [ - , 0 to 0 mph , 0 to 0 ] [ Ego : 0 to 0 mph , F ] WHILE : [ T1 ] <= [ 0 ] 
+	PHASE 2 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.183333 ] 
+	PHASE 3 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 1.9 ] 
+	PHASE 4 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 2.616667 ] 
+	PHASE 5 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 3.333334 ] 
+	PHASE 6 : [ Drive_Towards ] [ - , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 4.216667 ] 
+	PHASE 7 : [ TurnLeft_Away ] [ J1 , 30 to 30 mph , 10 to 10 ] [ Ego : 30 to 30 mph , F ] WHILE : [ T1 ] <= [ 6.966667 ] 
+	PHASE 8 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Car2 ] 
+	PHASE 1 : [ Stop ] [ - , 0 to 0 mph , 0 to 0 ] [ Ego : 0 to 0 mph , F ] WHILE : [ T1 ] <= [ 0 ] 
+	PHASE 2 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 1.166667 ] 
+	PHASE 3 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 1.666667 ] 
+	PHASE 4 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 2.083333 ] 
+	PHASE 5 : [ TurnLeft_Away ] [ J1 , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 3.55 ] 
+	PHASE 6 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 4 ] 
+	PHASE 7 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 4.366667 ] 
+	PHASE 8 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 4.733334 ] 
+	PHASE 9 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 5.1 ] 
+	PHASE 10 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 5.466667 ] 
+	PHASE 11 : [ Drive_Towards ] [ - , 60 to 60 mph , 10 to 10 ] [ Ego : 60 to 60 mph , F ] WHILE : [ T1 ] <= [ 5.833334 ] 
+	PHASE 12 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+WHEN : [ Ego ] is [ Stopped ] 
+DO : [ Pedestrian3 ] 
+	PHASE 1 : [ Follow_Path ] [ - , 3 to 3 mph , 10 to 10 ] [ Ego : 3 to 3 mph , F ] [ via Path3 ] WHILE : [ T1 ] <= [ 7.05 ] 
+	PHASE 2 : [ Stop ] [ - , 0 to 0 mph , -100 to -100 ] [ Ego : 0 to 0 mph , F ] 
+END
+
+ PATH : [ Path3 ] Step Size [ 4.833333 to 4.833333 ] STEPS : Step Step Step 
+
+ENVIRONMENT ELEMENTS : 
+DO : [ Env1 ] 
+Cloudiness [ 2 to 8 ] 
+Rainfall [ Light Rain : 2 to 2 ] 
+Snowfall [ Light Snow : 1 to 1 ] 
+Time of the day [ 12:00 to 12:59 ] 
+Illumination [ Day ] with [ Sun ] as light source

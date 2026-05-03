@@ -1,0 +1,2 @@
+Night-time driving. The ego-vehicle operates at night or in low-light conditions, where
+visibility is reduced, and hazards are harder to detect.

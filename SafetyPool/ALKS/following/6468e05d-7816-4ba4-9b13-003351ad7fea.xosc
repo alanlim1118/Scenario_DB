@@ -1,0 +1,524 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpenSCENARIO>
+	<FileHeader 
+		revMajor="1" 
+		revMinor="1" 
+		date="2024-07-16T11:20:36.8Z"
+		author="Verification and Validation Team, WMG"
+		description="This file has been auto-generated :v1.4"
+	/>
+	<ParameterDeclarations>
+		<ParameterDeclaration name="Ego_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_tOffset" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_sPosition" parameterType="double" value="9990.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="9990.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="Ego_init_speed" parameterType="double" value="16.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="16.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_init_heading" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.08726646259971647" />
+			</ConstraintGroup>
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="6.19591884457987" />
+				<ValueConstraint rule="lessThan" value="6.283185307179586" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_init_tOffset" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="equalTo" value="0.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_init_sPosition" parameterType="double" value="9957.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="9955.0" />
+				<ValueConstraint rule="lessThan" value="9960.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_init_speed" parameterType="double" value="16.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="16" />
+				<ValueConstraint rule="lessThan" value="17" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_1_speed" parameterType="double" value="16.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="16.0" />
+				<ValueConstraint rule="lessThan" value="17.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_azimuth" parameterType="double" value="3.141592653589793">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.39269908169872414" />
+				<ValueConstraint rule="lessThan" value="5.890486225480862" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_3_speed" parameterType="double" value="11.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="11.0" />
+				<ValueConstraint rule="lessThan" value="12.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_intensity" parameterType="double" value="17500.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="10000.0" />
+				<ValueConstraint rule="lessThan" value="25000.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_sun_elevation" parameterType="double" value="0.3490658503988659">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.17453292519943295" />
+				<ValueConstraint rule="lessThan" value="0.5235987755982988" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_3_acceleration" parameterType="double" value="-1.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-1.1" />
+				<ValueConstraint rule="lessThan" value="-0.9" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_1_acceleration" parameterType="double" value="0.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="-0.1" />
+				<ValueConstraint rule="lessThan" value="0.1" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_2_speed" parameterType="double" value="21.5">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="21.0" />
+				<ValueConstraint rule="lessThan" value="22.0" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="environment_init_wind_speed" parameterType="double" value="0.1">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.0" />
+				<ValueConstraint rule="lessThan" value="0.2" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+		<ParameterDeclaration name="LeadVehicle_1_2_acceleration" parameterType="double" value="1.0">
+			<ConstraintGroup>
+				<ValueConstraint rule="greaterOrEqual" value="0.9" />
+				<ValueConstraint rule="lessThan" value="1.1" />
+			</ConstraintGroup>
+		</ParameterDeclaration>
+	</ParameterDeclarations>
+
+	<CatalogLocations/>
+
+	<RoadNetwork>
+		<LogicFile filepath="6468e05d-7816-4ba4-9b13-003351ad7fea.xodr" />
+	</RoadNetwork>
+
+	<Entities>
+		<ScenarioObject name="Ego">
+			<Vehicle name="Ego" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+		<ScenarioObject name="LeadVehicle">
+			<Vehicle name="LeadVehicle" vehicleCategory="car">
+				<ParameterDeclarations/>
+				<BoundingBox>
+					<Center x="1.4" y="0.0" z="0.8"/>
+					<Dimensions width="2.0" length="4.2" height="1.6"/>
+				</BoundingBox>
+				<Performance maxSpeed="69.444" maxDeceleration="10.0" maxAcceleration="200"/>
+				<Axles>
+					<FrontAxle positionZ="0.25" trackWidth="1.75" positionX="2.8" maxSteering="0.5" wheelDiameter="0.5"/>
+					<RearAxle positionZ="0.25" trackWidth="1.75" positionX="0.0" maxSteering="0.0" wheelDiameter="0.5"/>
+				</Axles>
+				<Properties/>
+			</Vehicle>
+			<ObjectController/>
+		</ScenarioObject>
+	</Entities>
+	
+	<Storyboard>
+		<Init>
+			<Actions>
+				<GlobalAction>
+					<EnvironmentAction>
+						<Environment name="Env1">
+							<TimeOfDay animation="true" dateTime="2024-07-16T03:00:36.876+01:00"/>
+							<Weather cloudState="free">
+								<Sun intensity="$environment_init_sun_intensity" azimuth="$environment_init_sun_azimuth" elevation="$environment_init_sun_elevation" />
+								<Precipitation precipitationType="dry" precipitationIntensity="0.0" />
+								<Wind direction="0.0" speed="$environment_init_wind_speed" />
+							</Weather>
+						</Environment>
+					</EnvironmentAction>
+				</GlobalAction>
+				<Private entityRef="Ego">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="2" s="$Ego_init_sPosition" offset="$Ego_init_tOffset">
+									<Orientation h="$Ego_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$Ego_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+				<Private entityRef="LeadVehicle">
+					<PrivateAction>
+						<TeleportAction>
+				 			<Position>
+								<LanePosition roadId="1" laneId="2" s="$LeadVehicle_init_sPosition" offset="$LeadVehicle_init_tOffset">
+									<Orientation h="$LeadVehicle_init_heading" type="relative"/>
+								</LanePosition>
+							</Position>
+						</TeleportAction>
+					</PrivateAction>
+				 	<PrivateAction>
+				 			<LongitudinalAction>
+				 				<SpeedAction>
+				 					<SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time"/>
+				 					<SpeedActionTarget>
+				 						<AbsoluteTargetSpeed value="$LeadVehicle_init_speed"/>
+				 					</SpeedActionTarget>
+				 				</SpeedAction>
+				 			</LongitudinalAction>
+				 		</PrivateAction>
+				</Private>
+			</Actions>
+		</Init>
+		<Story name="SSMS1">
+			<Act name="SSMS1.ACT.Phase1.Agent.LeadVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase1.Actor.LeadVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="LeadVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ALeadVehicle.P1">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ALeadVehicle.P1.Drive_Away">
+							<Action name="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$LeadVehicle_1_1_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$LeadVehicle_1_1_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.0" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="TrivialCondition.1" delay ="0" conditionEdge="none">
+							<ByValueCondition>
+								<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase2.Agent.LeadVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase2.Actor.LeadVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="LeadVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ALeadVehicle.P2">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ALeadVehicle.P2.Drive_Away">
+							<Action name="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$LeadVehicle_1_2_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$LeadVehicle_1_2_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.2" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.startTransition.3" delay="7.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.stopTransition.4" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.startTransition.5" delay="7.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.endTransition.6" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.startTransition.7" delay="7.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.completeState.8" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.startTransition.9" delay="7.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.stopTransition.10" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.startTransition.11" delay="7.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.endTransition.12" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.startTransition.13" delay="7.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive.completeState.14" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase1.Agent.LeadVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase1.Agent.LeadVehicle.startTransition.15" delay="7.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase1.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+			<Act name="SSMS1.ACT.Phase3.Agent.LeadVehicle">
+				<ManeuverGroup maximumExecutionCount="1" name="Phase3.Actor.LeadVehicle">
+					<Actors selectTriggeringEntities="false">
+						<EntityRef entityRef="LeadVehicle"/>
+					</Actors>
+					<Maneuver name="S1.ALeadVehicle.P3">
+						<ParameterDeclarations/>
+						<Event maximumExecutionCount="1" priority="parallel" name="S1.ALeadVehicle.P3.Drive_Away">
+							<Action name="SSMS1.ACTION.Phase3.Agent.LeadVehicle.Drive"> 
+								<PrivateAction>
+									<LongitudinalAction>
+										<SpeedAction>
+											<SpeedActionDynamics dynamicsShape="sinusoidal" value="$LeadVehicle_1_3_acceleration" dynamicsDimension="rate"/>
+											<SpeedActionTarget>
+												<AbsoluteTargetSpeed value="$LeadVehicle_1_3_speed"/>
+											</SpeedActionTarget>
+										</SpeedAction>
+									</LongitudinalAction>
+								</PrivateAction>
+							</Action>
+							<StartTrigger>
+								<ConditionGroup>
+									<Condition name="TrivialCondition.16" delay ="0" conditionEdge="none">
+										<ByValueCondition>
+											<SimulationTimeCondition value="0" rule="greaterOrEqual"/>
+										</ByValueCondition>
+									</Condition>
+								</ConditionGroup>
+							</StartTrigger>
+						</Event>
+					</Maneuver>
+				</ManeuverGroup>
+				<StartTrigger>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.startTransition.17" delay="10.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.stopTransition.18" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.startTransition.19" delay="10.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.endTransition.20" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.startTransition.21" delay="10.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.completeState.22" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.startTransition.23" delay="10.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.stopTransition.24" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="stopTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.startTransition.25" delay="10.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.endTransition.26" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="endTransition"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.startTransition.27" delay="10.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+					<ConditionGroup>
+						<Condition name="action.SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive.completeState.28" delay="0.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="action" storyboardElementRef="SSMS1.ACTION.Phase2.Agent.LeadVehicle.Drive" state="completeState"/>
+							</ByValueCondition>
+						</Condition>
+						<Condition name="act.SSMS1.ACT.Phase2.Agent.LeadVehicle.startTransition.29" delay="10.0" conditionEdge="none">
+							<ByValueCondition>
+								<StoryboardElementStateCondition storyboardElementType="act" storyboardElementRef="SSMS1.ACT.Phase2.Agent.LeadVehicle" state="startTransition"/>
+							</ByValueCondition>
+						</Condition>
+					</ConditionGroup>
+				</StartTrigger>
+				<StopTrigger>
+				</StopTrigger>
+			</Act>
+		</Story>
+		<StopTrigger>
+			<ConditionGroup>
+			<Condition name="CollisionCondition.30" delay ="0" conditionEdge="none">
+				<ByEntityCondition>
+					<TriggeringEntities triggeringEntitiesRule="any">
+						<EntityRef entityRef="Ego" />
+						<EntityRef entityRef="LeadVehicle" />
+					</TriggeringEntities>
+					<EntityCondition>
+						<CollisionCondition>
+							<ByType type="vehicle"/>
+						</CollisionCondition>
+					</EntityCondition>
+				</ByEntityCondition>
+			</Condition>
+			</ConditionGroup>
+			<ConditionGroup>	
+				<Condition name="TC.31" delay="0.0" conditionEdge="none">
+					<ByValueCondition>
+						<SimulationTimeCondition value="40" rule="greaterOrEqual" />
+					</ByValueCondition>
+				</Condition>
+			</ConditionGroup>
+		</StopTrigger>
+	</Storyboard>
+	
+</OpenSCENARIO>

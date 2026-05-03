@@ -1,0 +1,46 @@
+VERSION : 8.2 
+AUTHOR : "WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)" 
+EXTENSION : None 
+
+SCENERY ELEMENTS : 
+DO : Map - roads and junctions network [ Network1 ] as : 
+Junctions : None 
+
+Roads : R1 : 
+START 
+Road type [ Motorway ] as [ R1 ] with zone as [ N/A ] 
+AND speed limit of [ 36 ] in a [ Rural ] environment with 
+Number of lanes [ 1 ] as [ R1 . L-1 , R1 . L-2 , R1 . L-3 ] 
+Road traffic direction [ Right-handed ] 
+Lane type [ Traffic lane ] 
+Lane markings [ Broken line ] with surface condition [ Dry ] 
+Horizontal road geometry [ S1 : Straight , CR1 : Curved , CR2 : Curved , S2 : Straight ] with curvature radius of [ S1 : N/A , CR1 : 787 to 787 , CR2 : -374 to -374 , S2 : N/A ] 
+Vertical road geometry [ Level plane ] 
+Road sign [ Speed limit ] as [ RS1 ] at [ 200.00 to 200.00 ] distance from START 
+Road sign [ Speed limit ] as [ RS2 ] at [ 400.00 to 400.00 ] distance from START 
+Road sign [ Speed limit ] as [ RS3 ] at [ 600.00 to 600.00 ] distance from START 
+Length [ S1 : 300.00 to 300.00 , CR1 : 100.00 to 100.00 , CR2 : 100.00 to 100.00 , S2 : 300.00 to 300.00 ] 
+AND Lane width [ 3.50 to 3.70 ] END
+ 
+
+DYNAMIC ELEMENTS : 
+INITIAL : Vehicle [ Ego ] in [ R1 . L-2 ] at a speed of [ 30.56 to 30.56 ] 
+AND Vehicle [ N1 ] in [ R1 . L-2 ] with a [ Longitudinal ] offset of [ 375.00 to 375.00 ] 
+AND at relative position [ F ] with relative heading angle [ 0.00 to 0.00 ] to [ Ego ] 
+AND 
+Global timer [ T1 ] = [ 0 ] 
+WHEN : [ Ego ] is [ Going_Ahead ] 
+DO : [ N1 ] 
+PHASE 1 : [ Stopped ] [ - , 0.00 to 0.00 , 0.00 to 0.00 ] [ Ego : -30.56 to -30.56 , F ]
+WHILE : [ N1 ] [ Longitudinal ] offset to [ Ego ] > [ 0 ] END
+ 
+
+ENVIRONMENT ELEMENTS : 
+DO : [ Env1 ] 
+Wind [ 0 to 0.2 ] 
+Cloudiness [ 3 to 4 ] 
+Rainfall [ None : N/A ] 
+Snowfall [ None : N/A ] 
+Time of the day [ 9 : 0 to 12 : 0 ] 
+Illumination [ Day ] with [ Sun ] as light source at [ 60 to 90 ] degree elevation 
+AND [ SL ] position

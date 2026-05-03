@@ -1,0 +1,20 @@
+Scenario overview:
+Version: 2.1
+Author: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/) BSI-Flex1889:v2.0'
+State: 'Final'
+
+There is no junction present. 
+
+There is 1 road, Road R1.
+Road R1 is a 2000 to 2000 'm' straight motorway, a level plane.
+
+There are 3 lanes on Road R1, Lane L1, Lane L2 and Lane L3. The travel direction between Lane L1 and Lane L2 is the same, the travel direction between Lane L2 and Lane L3 is the same. Lane L1 has broken line, Lane L2 has broken line, Lane L3 has broken line. 
+There is a regulatory sign on Road R1, there is a regulatory sign on Road R1, there is a regulatory sign on Road R1.
+There are 2 vehicles, vehicle ego and vehicle N1. 
+Vehicle ego is at Road R1 and Lane L2.
+Vehicle N1 is at Road R1 and Lane L2, and vehicle N1 is at front of vehicle ego with a distance of 300.0 to 300.0 'm'. 
+
+When vehicle ego is driving, vehicle N1 drives away from vehicle ego at its front with a distance, at a very high speed of 55.9 to 55.9 'mph'. And then vehicle N1 drives away from vehicle ego at its front with a distance, at a very high speed of 55.9 to 55.9 'mph'. 
+
+
+The scenario takes place between 09:00 to 12:00, under a lighting condition of 100.0 to 25000.0 'lx' , and a cloud condition of 3 to 4 'oktas'.  

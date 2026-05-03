@@ -1,0 +1,40 @@
+VERSION: 8.1
+EXTENSION: None
+AUTHOR: 'WMG, Intelligent Vehicles - V&V Team (https://warwick.ac.uk/fac/sci/wmg/research/cav/vandv/)'
+
+SCENERY ELEMENTS:
+DO: Map -roads and junctions network [Network1] as:
+Junctions: None
+Roads:
+R1: 
+START
+Road type [Distributor road] as [R1] with zone as [N/A] AND speed limit of [50] in an [Urban] environment with  
+Number of lanes [2] as [R1.L-1, R1.L1] 
+Road traffic direction [Right-handed] 
+Lane type [Traffic lane] 
+Lane markings [None] 
+Horizontal road geometry [Straight] 
+Vertical road geometry [Level plane]
+Roadway edge features [Pavement]
+Fixed road structures [Street lights: {spacing: 20 to 30, height: 4.5 to 12}]
+Fixed road structures [Trees, Buildings]
+Length [124 to 156] AND Lane width [3.2 to 3.3]  
+END
+
+DYNAMIC ELEMENTS:
+INITIAL: 	Vehicle [Ego] in [R1.L-1] with a [Lateral] offset of [-1.64 to 4.89] to [Start]
+		AND Global timer [T1] = [0]
+WHEN: [Ego] is [Going_Ahead] at a speed of [8.89 to 8.89]
+	DO: AUTO
+END: [T1] == [40]
+	OR Collision
+
+ENVIRONMENT ELEMENTS:
+DO: [Env1]
+  Wind [0 to 0.2]
+  Cloudiness [0 to 1]
+  Particulates [None]
+  Rainfall [None: N/A]
+  Snowfall [None: N/A]
+  Time of the day [08:00 to 20:00]
+  Illumination [Day] with [Sun] as light source at [0 to 90] degree elevation AND [F] position

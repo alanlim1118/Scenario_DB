@@ -1,0 +1,2 @@
+Crossing with oncoming bicycles. The ego-vehicle needs to perform a turn at an intersection
+yielding to bicycles crossing from either the left or right.

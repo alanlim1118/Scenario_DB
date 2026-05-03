@@ -1,0 +1,3 @@
+Crossing traffic running a red light at an intersection. The ego-vehicle is going straight at
+an intersection but a crossing vehicle runs a red light, forcing the ego-vehicle to avoid the
+collision. This scenario occurs at both signalized and non-signalized junctions.

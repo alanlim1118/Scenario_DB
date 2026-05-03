@@ -1,0 +1,2 @@
+Yield to emergency vehicle. The ego-vehicle is approached by an emergency vehicle coming
+from behind. The ego-vehicle must maneuver to allow the emergency vehicle to pass.

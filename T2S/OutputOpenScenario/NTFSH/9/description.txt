@@ -1,0 +1,2 @@
+Static cut-in. The ego-vehicle encounters a vehicle cutting into its lane from a lane of static
+traffic. The ego-vehicle must decelerate, brake or change lane to avoid a collision.

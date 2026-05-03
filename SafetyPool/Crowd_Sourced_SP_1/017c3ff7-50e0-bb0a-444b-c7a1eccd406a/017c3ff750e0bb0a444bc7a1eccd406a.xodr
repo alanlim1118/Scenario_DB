@@ -1,0 +1,1087 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="7" version="1.7" />
+  <road id="1" junction="-1" length="5.8" name="R2" rule="LHT">
+    <link>
+      <successor elementType="junction" elementId="1005" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="0.0" length="5.8" s="0.0" x="0.0" y="0.0">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="broken" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="2" junction="-1" length="63.8" name="R1" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1002" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="0.0" length="63.8" s="0.0" x="71.31439655172413" y="0.0">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="broken" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="3" junction="-1" length="5.8" name="R3" rule="LHT">
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="0.0" length="5.8" s="0.0" x="0.0" y="0.0">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="broken" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="4" junction="-1" length="121.8" name="R4" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1003" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="1.5707963267948966" length="121.8" s="0.0" x="38.55719827586206" y="32.757198275862066">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="broken" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="5" junction="-1" length="126.44" name="R5" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1007" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="0.0" length="126.44" s="0.0" x="71.31439655172413" y="0.0">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="broken" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="6" junction="-1" length="126.44" name="R6" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1006" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="4.71238898038469" length="126.44" s="0.0" x="38.557198275862056" y="-32.757198275862066">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="broken" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="7" junction="-1" length="43.90795965062653" name="RA1.R1" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1002" />
+      <successor elementType="junction" elementId="1001" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="4.324457945901931" length="43.90795965062653" s="0.0" x="55.73807291033694" y="-7.0207653994744605">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="8" junction="-1" length="14.75397982531327" name="RA1.R2" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1003" />
+      <successor elementType="junction" elementId="1002" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="5.895254272696828" length="14.75397982531327" s="0.0" x="45.57796367533655" y="17.180874634474854">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="9" junction="-1" length="14.75397982531327" name="RA1.R3" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1001" />
+      <successor elementType="junction" elementId="1003" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="1.1828652923121368" length="14.75397982531327" s="0.0" x="21.376323641387195" y="7.020765399474473">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="19" junction="-1" length="14.75397982531327" name="RA2.R1" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1006" />
+      <successor elementType="junction" elementId="1005" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="2.753661619107035" length="14.75397982531327" s="0.0" x="31.536432876387586" y="-17.18087463447488">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="20" junction="-1" length="14.753979825313285" name="RA2.R2" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1007" />
+      <successor elementType="junction" elementId="1006" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="4.324457945901931" length="14.753979825313285" s="0.0" x="55.73807291033694" y="-7.0207653994744605">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="21" junction="-1" length="43.907959650626516" name="RA2.R3" rule="LHT">
+    <link>
+      <predecessor elementType="junction" elementId="1005" />
+      <successor elementType="junction" elementId="1007" />
+    </link>
+    <type s="0.0" type="town">
+      <speed max="13.410818059901654" />
+    </type>
+    <planView>
+      <geometry hdg="1.1828652923121368" length="43.907959650626516" s="0.0" x="21.376323641387195" y="7.020765399474473">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="10" junction="1001" length="14.400000000000043" name="ConnectingRoad10" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="7" contactPoint="end" />
+      <successor elementType="road" elementId="9" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="1.9587273612776563" length="14.400000000000043" s="0.0" x="21.37632364138719" y="-7.020765399474465">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="11" junction="1001" length="19.080178440690666" name="ConnectingRoad11" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="7" contactPoint="end" />
+      <successor elementType="road" elementId="1" contactPoint="end" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="1.9587273612776563" length="2.51140445641507" s="0.0" x="21.37632364138719" y="-7.020765399474465">
+        <line />
+      </geometry>
+      <geometry hdg="1.9587273612776563" length="8.934329344367166" s="2.51140445641507" x="20.426324637524857" y="-4.695974175221835">
+        <arc curvature="0.13239553263814913" />
+      </geometry>
+      <geometry hdg="3.141592653589793" length="7.634444639908431" s="11.445733800782236" x="13.434444639908431" y="-9.349498191531527E-16">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="12" junction="1001" length="19.08017844069068" name="ConnectingRoad12" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="1" contactPoint="end" />
+      <successor elementType="road" elementId="9" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="0.0" length="7.634444639908424" s="0.0" x="5.8" y="0.0">
+        <line />
+      </geometry>
+      <geometry hdg="0.0" length="8.934329344367171" s="7.634444639908424" x="13.434444639908424" y="0.0">
+        <arc curvature="0.13239553263814907" />
+      </geometry>
+      <geometry hdg="1.1828652923121368" length="2.5114044564150846" s="16.568773984275595" x="20.426324637524854" y="4.69597417522183">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="13" junction="1002" length="14.400000000000025" name="ConnectingRoad13" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="8" contactPoint="end" />
+      <successor elementType="road" elementId="7" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="5.1003200148674495" length="14.400000000000025" s="0.0" x="55.73807291033694" y="7.020765399474443">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="14" junction="1002" length="19.08017844069067" name="ConnectingRoad14" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="8" contactPoint="end" />
+      <successor elementType="road" elementId="2" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="5.1003200148674495" length="2.5114044564150726" s="0.0" x="55.73807291033694" y="7.020765399474443">
+        <line />
+      </geometry>
+      <geometry hdg="5.1003200148674495" length="8.934329344367166" s="2.5114044564150726" x="56.68807191419928" y="4.69597417522181">
+        <arc curvature="0.13239553263814913" />
+      </geometry>
+      <geometry hdg="0.0" length="7.6344446399084305" s="11.44573380078224" x="63.6799519118157" y="0.0">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="15" junction="1002" length="19.080178440690666" name="ConnectingRoad15" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="2" contactPoint="start" />
+      <successor elementType="road" elementId="7" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="3.141592653589793" length="7.634444639908423" s="0.0" x="71.31439655172413" y="0.0">
+        <line />
+      </geometry>
+      <geometry hdg="3.141592653589793" length="8.934329344367164" s="7.634444639908423" x="63.67995191181571" y="9.349498191531519E-16">
+        <arc curvature="0.13239553263814927" />
+      </geometry>
+      <geometry hdg="4.324457945901931" length="2.5114044564150784" s="16.568773984275587" x="56.68807191419928" y="-4.6959741752218225">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="16" junction="1003" length="14.399999999999975" name="ConnectingRoad16" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="9" contactPoint="end" />
+      <successor elementType="road" elementId="8" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="0.387931034482758" length="14.399999999999975" s="0.0" x="31.536432876387597" y="17.180874634474876">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="17" junction="1003" length="19.080178440690677" name="ConnectingRoad17" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="9" contactPoint="end" />
+      <successor elementType="road" elementId="4" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="0.387931034482758" length="2.511404456415071" s="0.0" x="31.536432876387597" y="17.180874634474876">
+        <line />
+      </geometry>
+      <geometry hdg="0.387931034482758" length="8.93432934436717" s="2.511404456415071" x="33.86122410064023" y="18.130873638337206">
+        <arc curvature="0.1323955326381493" />
+      </geometry>
+      <geometry hdg="1.5707963267948966" length="7.634444639908438" s="11.44573380078224" x="38.55719827586206" y="25.12275363595363">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="18" junction="1003" length="19.080178440690705" name="ConnectingRoad18" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="4" contactPoint="start" />
+      <successor elementType="road" elementId="8" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="4.71238898038469" length="7.634444639908441" s="0.0" x="38.55719827586206" y="32.757198275862066">
+        <line />
+      </geometry>
+      <geometry hdg="4.71238898038469" length="8.934329344367184" s="7.634444639908441" x="38.55719827586206" y="25.122753635953625">
+        <arc curvature="0.1323955326381491" />
+      </geometry>
+      <geometry hdg="5.895254272696828" length="2.5114044564150824" s="16.568773984275623" x="43.253172451083906" y="18.130873638337192">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="22" junction="1005" length="14.400000000000043" name="ConnectingRoad22" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="19" contactPoint="end" />
+      <successor elementType="road" elementId="21" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="1.9587273612776563" length="14.400000000000043" s="0.0" x="21.37632364138719" y="-7.020765399474465">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="23" junction="1005" length="19.080178440690666" name="ConnectingRoad23" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="19" contactPoint="end" />
+      <successor elementType="road" elementId="1" contactPoint="end" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="1.9587273612776563" length="2.51140445641507" s="0.0" x="21.37632364138719" y="-7.020765399474465">
+        <line />
+      </geometry>
+      <geometry hdg="1.9587273612776563" length="8.934329344367166" s="2.51140445641507" x="20.426324637524857" y="-4.695974175221835">
+        <arc curvature="0.13239553263814913" />
+      </geometry>
+      <geometry hdg="3.141592653589793" length="7.634444639908431" s="11.445733800782236" x="13.434444639908431" y="-9.349498191531527E-16">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="24" junction="1005" length="19.08017844069068" name="ConnectingRoad24" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="1" contactPoint="end" />
+      <successor elementType="road" elementId="21" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="0.0" length="7.634444639908424" s="0.0" x="5.8" y="0.0">
+        <line />
+      </geometry>
+      <geometry hdg="0.0" length="8.934329344367171" s="7.634444639908424" x="13.434444639908424" y="0.0">
+        <arc curvature="0.13239553263814907" />
+      </geometry>
+      <geometry hdg="1.1828652923121368" length="2.5114044564150846" s="16.568773984275595" x="20.426324637524854" y="4.69597417522183">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="25" junction="1006" length="14.399999999999975" name="ConnectingRoad25" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="20" contactPoint="end" />
+      <successor elementType="road" elementId="19" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="3.529523688072551" length="14.399999999999975" s="0.0" x="45.57796367533652" y="-17.180874634474883">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="26" junction="1006" length="19.080178440690673" name="ConnectingRoad26" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="20" contactPoint="end" />
+      <successor elementType="road" elementId="6" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="3.529523688072551" length="2.5114044564150753" s="0.0" x="45.57796367533652" y="-17.180874634474883">
+        <line />
+      </geometry>
+      <geometry hdg="3.529523688072551" length="8.934329344367168" s="2.5114044564150753" x="43.253172451083884" y="-18.130873638337217">
+        <arc curvature="0.13239553263814932" />
+      </geometry>
+      <geometry hdg="4.71238898038469" length="7.6344446399084305" s="11.445733800782243" x="38.557198275862056" y="-25.122753635953636">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="27" junction="1006" length="19.080178440690673" name="ConnectingRoad27" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="6" contactPoint="start" />
+      <successor elementType="road" elementId="19" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="1.5707963267948966" length="7.634444639908431" s="0.0" x="38.557198275862056" y="-32.757198275862066">
+        <line />
+      </geometry>
+      <geometry hdg="1.5707963267948966" length="8.934329344367168" s="7.634444639908431" x="38.557198275862056" y="-25.122753635953636">
+        <arc curvature="0.13239553263814932" />
+      </geometry>
+      <geometry hdg="2.753661619107035" length="2.5114044564150744" s="16.568773984275598" x="33.86122410064022" y="-18.130873638337214">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="28" junction="1007" length="14.400000000000025" name="ConnectingRoad28" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="21" contactPoint="end" />
+      <successor elementType="road" elementId="20" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="5.1003200148674495" length="14.400000000000025" s="0.0" x="55.73807291033694" y="7.020765399474443">
+        <arc curvature="-0.05387931034482759" />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="29" junction="1007" length="19.08017844069067" name="ConnectingRoad29" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="21" contactPoint="end" />
+      <successor elementType="road" elementId="5" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="5.1003200148674495" length="2.5114044564150726" s="0.0" x="55.73807291033694" y="7.020765399474443">
+        <line />
+      </geometry>
+      <geometry hdg="5.1003200148674495" length="8.934329344367166" s="2.5114044564150726" x="56.68807191419928" y="4.69597417522181">
+        <arc curvature="0.13239553263814913" />
+      </geometry>
+      <geometry hdg="0.0" length="7.6344446399084305" s="11.44573380078224" x="63.6799519118157" y="0.0">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <road id="30" junction="1007" length="19.080178440690666" name="ConnectingRoad30" rule="LHT">
+    <link>
+      <predecessor elementType="road" elementId="5" contactPoint="start" />
+      <successor elementType="road" elementId="20" contactPoint="start" />
+    </link>
+    <type s="0.0" type="unknown" />
+    <planView>
+      <geometry hdg="3.141592653589793" length="7.634444639908423" s="0.0" x="71.31439655172413" y="0.0">
+        <line />
+      </geometry>
+      <geometry hdg="3.141592653589793" length="8.934329344367164" s="7.634444639908423" x="63.67995191181571" y="9.349498191531519E-16">
+        <arc curvature="0.13239553263814927" />
+      </geometry>
+      <geometry hdg="4.324457945901931" length="2.5114044564150784" s="16.568773984275587" x="56.68807191419928" y="-4.6959741752218225">
+        <line />
+      </geometry>
+    </planView>
+    <lanes>
+      <laneSection s="0.0">
+        <left>
+          <lane id="1" level="true" type="driving">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width a="3.7" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+            <roadMark color="standard" sOffset="0.0" type="solid" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="true" type="driving">
+            <width a="0.0" b="0.0" c="0.0" d="0.0" sOffset="0.0" />
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+  </road>
+  <junction id="1001" name="J1001">
+    <connection connectingRoad="10" contactPoint="start" id="100" incomingRoad="7">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="11" contactPoint="start" id="101" incomingRoad="7">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="12" contactPoint="start" id="102" incomingRoad="1">
+      <laneLink from="1" to="1" />
+    </connection>
+  </junction>
+  <junction id="1002" name="J1002">
+    <connection connectingRoad="13" contactPoint="start" id="103" incomingRoad="8">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="14" contactPoint="start" id="104" incomingRoad="8">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="15" contactPoint="start" id="105" incomingRoad="2">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction id="1003" name="J1003">
+    <connection connectingRoad="16" contactPoint="start" id="106" incomingRoad="9">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="17" contactPoint="start" id="107" incomingRoad="9">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="18" contactPoint="start" id="108" incomingRoad="4">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction id="1005" name="J1005">
+    <connection connectingRoad="22" contactPoint="start" id="109" incomingRoad="19">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="23" contactPoint="start" id="110" incomingRoad="19">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="24" contactPoint="start" id="111" incomingRoad="1">
+      <laneLink from="1" to="1" />
+    </connection>
+  </junction>
+  <junction id="1006" name="J1006">
+    <connection connectingRoad="25" contactPoint="start" id="112" incomingRoad="20">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="26" contactPoint="start" id="113" incomingRoad="20">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="27" contactPoint="start" id="114" incomingRoad="6">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+  <junction id="1007" name="J1007">
+    <connection connectingRoad="28" contactPoint="start" id="115" incomingRoad="21">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="29" contactPoint="start" id="116" incomingRoad="21">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection connectingRoad="30" contactPoint="start" id="117" incomingRoad="5">
+      <laneLink from="-1" to="1" />
+    </connection>
+  </junction>
+</OpenDRIVE>

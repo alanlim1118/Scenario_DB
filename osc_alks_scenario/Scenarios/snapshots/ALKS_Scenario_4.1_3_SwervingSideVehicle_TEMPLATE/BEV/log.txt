@@ -1,0 +1,130 @@
+esmini GIT REV: v3.0.1-0-edd82328
+esmini GIT TAG: v3.0.1
+esmini GIT BRANCH: tags/v3.0.1^0
+esmini BUILD VERSION: 6063
+[] [info] Loaded config file: /home/alan/esmini-demo_Linux/esmini-demo/config.yml (/home/alan/esmini-demo_Linux/esmini-demo/bin/../config.yml)
+[] [info] Loaded /home/alan/Scenario_DB/osc_alks_scenario/Scenarios/ALKS_Scenario_4.1_3_SwervingSideVehicle_TEMPLATE.xosc
+[2026-04-28 11:12:16]
+[] [info] Player options: --osc /home/alan/Scenario_DB/osc_alks_scenario/Scenarios/ALKS_Scenario_4.1_3_SwervingSideVehicle_TEMPLATE.xosc --capture_screen --camera_mode top --fixed_timestep 0.033 --ground_plane auto --headless --info_text 1 --logfile_path log.txt --log_level info --text_scale 1.0 --traj_filter 0.1 
+[] [info] Run simulation decoupled from realtime, with fixed timestep: 0.03
+[] [info] Generated seed 865441080
+[] [info] Loading /home/alan/Scenario_DB/osc_alks_scenario/Scenarios/ALKS_Scenario_4.1_3_SwervingSideVehicle_TEMPLATE.xosc (v1.0)
+[] [info] 0 variables
+[] [info] Loaded OpenDRIVE: /home/alan/Scenario_DB/osc_alks_scenario/Scenarios/ALKS_Road.xodr
+[] [info] Assigned 3D model /home/alan/esmini-demo_Linux/esmini-demo/resources/models/car_white.osgb to vehicle car_ego
+[] [warn] Missing esminiController property, using controller name: ALKSController
+[] [info] Add and deactivate new object "Ego" (id 0)
+[] [info] Assigned 3D model /home/alan/esmini-demo_Linux/esmini-demo/resources/models/car_red.osgb to vehicle car
+[] [info] Add and deactivate new object "SideVehicle" (id 1)
+[] [info] 8 parameters:
+[] [info]    Swerve_MaxLateralAcc = 0.3
+[] [info]    Swerve_Offset_Right = -1.0
+[] [info]    Swerve_Offset_Left = 1.0
+[] [info]    SideVehicle_InitPosition_RelativeLaneId = 1
+[] [info]    SideVehicle_InitLongitudinalOffset = 0.0
+[] [info]    SideVehicle_Model = car
+[] [info]    Duration = 40
+[] [info]    Ego_InitSpeed_Ve0 = 16.66666667
+[0.000] [info] Window created at 60,60 with size 800,400
+[0.000] [info] Generating a simplistic 3D model of the road network
+[0.000] [info] Activate continuous screen capture
+[0.000] [info] Init Ego TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] Ego New position:
+[0.000] [info] Pos(5.00, -8.00, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -4 s 5.00 offset 0.00 t -8.00
+[0.000] [info] Init Ego LongitudinalAction initState -> startTransition -> runningState
+[0.000] [info] Init SideVehicle TeleportAction initState -> startTransition -> runningState
+[0.000] [info] Starting teleport Action
+[0.000] [info] SideVehicle New position:
+[0.000] [info] Pos(5.00, -4.50, 0.00) Rot(0.00, 0.00, 0.00) roadId 0 laneId -3 s 5.00 offset 0.00 t -4.50
+[0.000] [info] Init SideVehicle LongitudinalAction initState -> startTransition -> runningState
+[0.000] [info] storyBoard initState -> startTransition -> runningState
+[0.000] [info] ActivateALKSControllerStory initState -> startTransition -> runningState
+[0.000] [info] ActivateALKSControllerAct initState -> initToStandbyTransition -> standbyState
+[0.000] [info] SwerveStory initState -> startTransition -> runningState
+[0.000] [info] SwerveAct initState -> initToStandbyTransition -> standbyState
+[0.000] [info] Init Ego TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init Ego LongitudinalAction runningState -> endTransition -> completeState
+[0.000] [info] Init SideVehicle TeleportAction runningState -> endTransition -> completeState
+[0.000] [info] Init SideVehicle LongitudinalAction runningState -> endTransition -> completeState
+[0.033] [info] ActivateALKSControllerActCondition: true, delay: 0.00, 0.0330 > 0.0000, edge: rising
+[0.033] [info] Trigger /------------------------------------------------
+[0.033] [info] Group 0:
+[0.033] [info] ActivateALKSControllerActCondition: true
+[0.033] [info] Trigger  ------------------------------------------------/
+[0.033] [info] ActivateALKSControllerAct standbyState -> startTransition -> runningState
+[0.033] [info] ActivateALKSControllerSequence initState -> startTransition -> runningState
+[0.033] [info] ActivateALKSControllerManeuver initState -> startTransition -> runningState
+[0.033] [info] ActivateALKSControllerEvent initState -> initToStandbyTransition -> standbyState
+[0.033] [info] SwerveActStart: true, delay: 0.00, 0.0330 > 0.0000, edge: rising
+[0.033] [info] Trigger /------------------------------------------------
+[0.033] [info] Group 0:
+[0.033] [info] SwerveActStart: true
+[0.033] [info] Trigger  ------------------------------------------------/
+[0.033] [info] SwerveAct standbyState -> startTransition -> runningState
+[0.033] [info] SwerveSequence initState -> startTransition -> runningState
+[0.033] [info] SwerveManeuver initState -> startTransition -> runningState
+[0.033] [info] SwerveEvent initState -> initToStandbyTransition -> standbyState
+[0.033] [info] SwerveEvent2 initState -> initToStandbyTransition -> standbyState
+[0.033] [info] SwerveEvent3 initState -> initToStandbyTransition -> standbyState
+[0.033] [info] SwerveEvent4 initState -> initToStandbyTransition -> standbyState
+[5.016] [info] SwerveEventStart: true, delay: 0.00, 5.0160 > 5.0000, edge: rising
+[5.016] [info] Trigger /------------------------------------------------
+[5.016] [info] Group 0:
+[5.016] [info] SwerveEventStart: true
+[5.016] [info] Trigger  ------------------------------------------------/
+[5.016] [info] SwerveEvent standbyState -> startTransition -> runningState
+[5.016] [info] SwerveAction initState -> startTransition -> runningState
+[9.075] [info] SwerveAction runningState -> endTransition -> completeState
+[9.075] [info] SwerveEvent complete after 1 execution
+[9.075] [info] SwerveEvent runningState -> endTransition -> completeState
+[9.108] [info] SwerveEvent2Start: true, delay: 5.00, SwerveAction, COMPLETE / END_TRANSITION == END_TRANSITION, edge: rising
+[9.141] [info] SwerveEvent2Start: false, delay: 5.00, SwerveAction, COMPLETE / UNDEFINED_TRANSITION == END_TRANSITION, edge: rising
+[14.124] [info] Trigger /------------------------------------------------
+[14.124] [info] Group 0:
+[14.124] [info] SwerveEvent2Start: true
+[14.124] [info] Trigger  ------------------------------------------------/
+[14.124] [info] SwerveEvent2 standbyState -> startTransition -> runningState
+[14.124] [info] SwerveAction2 initState -> startTransition -> runningState
+[18.183] [info] SwerveAction2 runningState -> endTransition -> completeState
+[18.183] [info] SwerveEvent2 complete after 1 execution
+[18.183] [info] SwerveEvent2 runningState -> endTransition -> completeState
+[18.216] [info] SwerveEvent3Start: true, delay: 0.00, SwerveAction2, COMPLETE / END_TRANSITION == END_TRANSITION, edge: rising
+[18.216] [info] Trigger /------------------------------------------------
+[18.216] [info] Group 0:
+[18.216] [info] SwerveEvent3Start: true
+[18.216] [info] Trigger  ------------------------------------------------/
+[18.216] [info] SwerveEvent3 standbyState -> startTransition -> runningState
+[18.216] [info] SwerveAction3 initState -> startTransition -> runningState
+[22.275] [info] SwerveAction3 runningState -> endTransition -> completeState
+[22.275] [info] SwerveEvent3 complete after 1 execution
+[22.275] [info] SwerveEvent3 runningState -> endTransition -> completeState
+[22.308] [info] SwerveEvent4Start: true, delay: 5.00, SwerveAction3, COMPLETE / END_TRANSITION == END_TRANSITION, edge: rising
+[22.341] [info] SwerveEvent4Start: false, delay: 5.00, SwerveAction3, COMPLETE / UNDEFINED_TRANSITION == END_TRANSITION, edge: rising
+[27.324] [info] Trigger /------------------------------------------------
+[27.324] [info] Group 0:
+[27.324] [info] SwerveEvent4Start: true
+[27.324] [info] Trigger  ------------------------------------------------/
+[27.324] [info] SwerveEvent4 standbyState -> startTransition -> runningState
+[27.324] [info] SwerveAction4 initState -> startTransition -> runningState
+[31.383] [info] SwerveAction4 runningState -> endTransition -> completeState
+[31.383] [info] SwerveEvent4 complete after 1 execution
+[31.383] [info] SwerveEvent4 runningState -> endTransition -> completeState
+[31.383] [info] SwerveManeuver runningState -> endTransition -> completeState
+[31.383] [info] SwerveSequence complete after 1 execution
+[31.383] [info] SwerveSequence runningState -> endTransition -> completeState
+[31.383] [info] SwerveAct runningState -> endTransition -> completeState
+[31.383] [info] SwerveStory runningState -> endTransition -> completeState
+[40.029] [info] End: true, delay: 0.00, 40.0290 > 40.0000, edge: rising
+[40.029] [info] Trigger /------------------------------------------------
+[40.029] [info] Group 0:
+[40.029] [info] End: true
+[40.029] [info] Trigger  ------------------------------------------------/
+[40.029] [info] ActivateALKSControllerEvent standbyState -> stopTransition -> completeState
+[40.029] [info] ActivateALKSControllerManeuver runningState -> endTransition -> completeState
+[40.029] [info] ActivateALKSControllerSequence complete after 1 execution
+[40.029] [info] ActivateALKSControllerSequence runningState -> endTransition -> completeState
+[40.029] [info] ActivateALKSControllerAct runningState -> endTransition -> completeState
+[40.029] [info] ActivateALKSControllerStory runningState -> endTransition -> completeState
+[40.029] [info] storyBoard runningState -> stopTransition -> completeState
+[40.029] [info] Closing

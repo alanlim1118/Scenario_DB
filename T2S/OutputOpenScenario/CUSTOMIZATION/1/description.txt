@@ -1,0 +1,4 @@
+An ego car was making a left turn at an intersection when a npc traffic vehicle suddenly
+accelerated from the right lane of ego car and changed lanes to the left, overtaking the ego
+car and stopping it, under very heavy rain weather conditions, with a posted speed limit of
+55 mph or more.
